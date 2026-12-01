@@ -1,6 +1,60 @@
 window.SHELF = {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "posts": [
+  {
+   "code": "DgZChxViW7-",
+   "date": "2026-11-30",
+   "book": "킬러의 영업술",
+   "video": false,
+   "kind": "서평",
+   "spoiler": false,
+   "hook": "킬러의 영업술 / 노미야 유 / 권영주 / 내친구의서재 / 2026년 11월"
+  },
+  {
+   "code": "DgU1X40u9bp",
+   "date": "2026-11-28",
+   "book": "명탐정의 제물",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "명함은 있는데, 서점이 보이지 않습니다."
+  },
+  {
+   "code": "DgXTQ65OGBX",
+   "date": "2026-11-26",
+   "book": "킬러의 영업술",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "총이 겨눠진 구덩이 속에서, 한 영업사원이 자기 자신을 팔기 시작합니다."
+  },
+  {
+   "code": "DgWcWFSuko_",
+   "date": "2026-11-26",
+   "book": "에이전트 워크플로우",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "AI가 이 도면에서 이 칸만 비워 뒀습니다."
+  },
+  {
+   "code": "DgUnoOquexs",
+   "date": "2026-11-26",
+   "book": "미네르바의 보복",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "미키 아키코 『미네르바의 보복』"
+  },
+  {
+   "code": "DgSJutaOjSR",
+   "date": "2026-11-26",
+   "book": "미네르바의 보복",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "경매가 시작된 집에 초인종이 울렸습니다."
+  },
   {
    "code": "DgPk5WeO46s",
    "date": "2026-11-26",
@@ -1293,7 +1347,7 @@ window.SHELF = {
    "date": "2026-07-31",
    "book": "명탐정의 제물",
    "video": true,
-   "kind": "서평",
+   "kind": "영상",
    "spoiler": false,
    "hook": "#명탐정의제물 #시라이도모유키 "
   },
@@ -1377,6 +1431,15 @@ window.SHELF = {
    "kind": "게시물",
    "spoiler": false,
    "hook": "마야 유타카의 안녕 신을 읽었습니다."
+  },
+  {
+   "code": "DZMlofaJXLy",
+   "date": "2026-06-05",
+   "book": "명탐정의 제물",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "계속 테스트중..."
   },
   {
    "code": "DZMMNf6JBLx",
@@ -4313,6 +4376,15 @@ window.SHELF = {
    "hook": "붉은 박물관 / 오야마 세이이치로 / 리드비 / 2023년 09월"
   },
   {
+   "code": "Cxr52t2u1vf",
+   "date": "2023-09-26",
+   "book": "명탐정의 제물",
+   "video": false,
+   "kind": "게시물",
+   "spoiler": false,
+   "hook": "돌아온 이프로의 명절 추천 책!"
+  },
+  {
    "code": "CxprImGLoI2",
    "date": "2023-09-26",
    "book": "젠슈의 발소리",
@@ -4574,15 +4646,6 @@ window.SHELF = {
    "hook": "누군가 이 마을에서 / 사노 히로미 / 문예춘추사 / 2023년 08월"
   },
   {
-   "code": "Cu_yqdxxjoO",
-   "date": "2023-07-22",
-   "book": "누군가 이 마을에서",
-   "video": false,
-   "kind": "게시물",
-   "spoiler": false,
-   "hook": "#받았다그램 "
-  },
-  {
    "code": "CvBo5ThxbXV",
    "date": "2023-07-22",
    "book": "명탐정의 제물",
@@ -4590,6 +4653,15 @@ window.SHELF = {
    "kind": "서평",
    "spoiler": false,
    "hook": "명탐정의 제물 / 시라이 도모유키 / 내친구의 서재 / 2023년 07월"
+  },
+  {
+   "code": "Cu_yqdxxjoO",
+   "date": "2023-07-22",
+   "book": "누군가 이 마을에서",
+   "video": false,
+   "kind": "게시물",
+   "spoiler": false,
+   "hook": "#받았다그램 "
   },
   {
    "code": "Cu9XH6SrP5S",
@@ -4608,6 +4680,15 @@ window.SHELF = {
    "kind": "게시물",
    "spoiler": false,
    "hook": "후반부만 남았는데 페이지 줄어드는게 아깝다.."
+  },
+  {
+   "code": "Cu6GR-1xAii",
+   "date": "2023-07-19",
+   "book": "명탐정의 제물",
+   "video": false,
+   "kind": "게시물",
+   "spoiler": false,
+   "hook": "시라이 도모유키의 명탐정의 제물과 히가시노 게이고의 눈에 갇힌 외딴 산장에서를 받았습니다."
   },
   {
    "code": "Cu0RGX_y10K",
@@ -4653,6 +4734,15 @@ window.SHELF = {
    "kind": "게시물",
    "spoiler": false,
    "hook": "우와 저의 바램이 통한건가요?"
+  },
+  {
+   "code": "CumAJxCr_jV",
+   "date": "2023-07-12",
+   "book": "명탐정의 제물",
+   "video": false,
+   "kind": "게시물",
+   "spoiler": false,
+   "hook": "2023년 7월 2주 알라딘 일본 추리 미스터리 순위입니다."
   },
   {
    "code": "CugJEtNxkFU",
@@ -4707,6 +4797,15 @@ window.SHELF = {
    "kind": "게시물",
    "spoiler": false,
    "hook": "이 책이 드디어 #다산북스 에서 출간됩니다"
+  },
+  {
+   "code": "CuDXACaSIky",
+   "date": "2023-06-28",
+   "book": "명탐정의 제물",
+   "video": false,
+   "kind": "게시물",
+   "spoiler": false,
+   "hook": "6월 4주 알라딘 일본 추리 미스터리 Top10 입니다."
   },
   {
    "code": "CuAd3rZS1eB",
@@ -16996,7 +17095,7 @@ window.SHELF = {
    "genre": "소설",
    "deep": true,
    "slug": "명탐정의-제물",
-   "excerpt": "가장 치밀한 소설 중 하나!",
+   "excerpt": "이 말은 꼭 하고 시작해야겠습니다 지금까지 아니 앞으로도 이 책을 뛰어 넘는 미스터리는 나오기 쉽지 않을 것입니다. 책은 약 540페이지로 적은 분량은 아니며, 총 10개의 챕터로 구성되어 있습니다 전일담 / 발단 / 방문 1일째 1978년 11월 15일 2일째 1978년 11월 16일 3일째 1978년 11월 17일 4일째 1978년 11월 18일 종언 / 후일담 / 후일담2 책의 구성 또한 완벽합니다. 충격적인 내용으로 이야기가 시작되며, 이야기의 2/3 정도는 굉장히 잘만들어진 본격 미스터리의 공식을 잘 따르면서 진행됩니다. 나머지 1/3은 필살기입니다. 굉장히 영리하고 독특한 사건의 해결부분이 펼쳐집니다.",
    "pages": 548,
    "pubdate": "2023-07-25",
    "translators": [
@@ -18372,6 +18471,26 @@ window.SHELF = {
    "pages": 364,
    "pubdate": "2026-09-16",
    "country": "한국"
+  },
+  "킬러의 영업술": {
+   "author": "노미야 유",
+   "cover": "covers/0e2e098b02.jpg",
+   "publisher": "내친구의서재",
+   "aladin": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=407330960",
+   "rating": 5.0,
+   "plus": false,
+   "gajebon": false,
+   "genre": "소설",
+   "deep": false,
+   "slug": "킬러의-영업술",
+   "excerpt": "와 정말 재미있습니다. 어쩌면 뻔한 것 같은데…영업 이야기가 이렇게 손에 땀을 쥐게 할 줄은 몰랐습니다. 책은 약 340쪽, 크게 3개의 장으로 이루어져 있습니다. 주요인물은 이렇습니다. 도리이 가즈키는 보안 장비 방문판매 회사의 최고의 영업사원입니다. 이야기는 거의 그의 시점으로 흘러갑니다 살인청부 회사의 사장인 가자마, 금방의 젊은 킬러 미미즈와 그의 회사 킬러들과 대기업(?)인 살인청부 회사 스오 상회의 미쿠와 모즈가 주요 등장 인물입니다 이야기는 이렇습니다. 도리이는 이달도 달성률 224퍼센트로 9월 MVP 표창을 받았지만, 그는 조금도 기쁘지 않습니다. 이런 공허함이 바로 그의 영업 실적을 올리는 비결입니다",
+   "pages": 340,
+   "pubdate": "2026-11-20",
+   "translators": [
+    "권영주"
+   ],
+   "country": "일본",
+   "rank_best": 2
   }
  }
 };

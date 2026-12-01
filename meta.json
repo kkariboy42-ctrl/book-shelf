@@ -1432,5 +1432,15 @@
   "pages": 364,
   "pubdate": "2026-09-16",
   "country": "한국"
+ },
+ "킬러의 영업술": {
+  "pages": 340,
+  "pubdate": "2026-11-20",
+  "translators": [
+   "권영주"
+  ],
+  "country": "일본",
+  "rank_best": 2,
+  "rank_weeks": 1
  }
 }

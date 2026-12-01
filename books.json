@@ -1724,5 +1724,15 @@
   "plus": false,
   "gajebon": false,
   "genre": "소설"
+ },
+ "킬러의 영업술": {
+  "author": "노미야 유",
+  "cover": "covers/0e2e098b02.jpg",
+  "publisher": "내친구의서재",
+  "aladin": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=407330960",
+  "rating": 5.0,
+  "plus": false,
+  "gajebon": false,
+  "genre": "소설"
  }
 }
