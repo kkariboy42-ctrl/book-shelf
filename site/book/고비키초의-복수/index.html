@@ -608,6 +608,12 @@ a{text-underline-offset:.22em;text-decoration-thickness:1px}
 .followbtn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:#e08a74;color:#fff;font:800 14px var(--sans);text-decoration:none;white-space:nowrap}
 .followbtn:hover{filter:brightness(1.08)}
 .followbtn .ico{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2}
+/* 카톡 책 추천 봇으로 가는 길(12-01) — 카카오 노랑, 책 페이지에선 서평 아래 한 줄 */
+.kakaobtn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:#FEE500;color:#191919;font:800 14px var(--sans);text-decoration:none;white-space:nowrap}
+.kakaobtn:hover{filter:brightness(.96)}
+.kakaobtn .ico{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2}
+.kakaobox{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:22px 0 22px;padding:14px 16px;border:1px solid var(--line, #ddd);border-radius:14px}
+.kakaobox span{font:500 14px var(--sans);color:var(--muted, #666)}
 .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:860px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat{grid-column:auto}.stat:nth-child(4){border-left:1px solid var(--line)}}
 @media (max-width:520px){
@@ -628,7 +634,7 @@ a{text-underline-offset:.22em;text-decoration-thickness:1px}
 <section class="hero" id="hero"><div class="wrap">
   <h1 id="h-title"><span class="nw">고를 때는 별점,</span> <span class="nw">다 읽고 나면</span> <span class="nw">결말 해설</span></h1>
   <p class="sub" id="h-sub">인스타그램 @kkariboy42에 올린 <span class="nw">추리·미스터리·호러</span> 서평을 책별로 모았습니다. <span class="nw">결말 해설은</span> 접어 두었으니 안심하셔도 됩니다.</p>
-  <div class="followrow" id="followrow"><a class="followbtn" href="https://www.instagram.com/kkariboy42/" target="_blank" rel="noopener">@kkariboy42 팔로우 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><span>새 서평과 단편 영화는 인스타그램에 먼저 올립니다</span></div>
+  <div class="followrow" id="followrow"><a class="followbtn" href="https://www.instagram.com/kkariboy42/" target="_blank" rel="noopener">@kkariboy42 팔로우 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><span>새 서평과 단편 영화는 인스타그램에 먼저 올립니다</span><a class="kakaobtn" href="https://pf.kakao.com/_pBhxeX/chat" target="_blank" rel="noopener">카톡으로 책 추천받기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
   <div class="searchbox"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input class="search" id="q" type="search" placeholder="책 제목이나 작가로 찾기" aria-label="책 찾기"></div>
   <div class="stats" id="stats"></div>
@@ -641,6 +647,7 @@ a{text-underline-offset:.22em;text-decoration-thickness:1px}
     <p><a href="/">책장 처음으로</a></p>
     <p><a href="/ranking/">알라딘 주간 순위</a></p>
     <p><a href="/zine/">월간 책호스터</a></p>
+    <p><a href="https://pf.kakao.com/_pBhxeX/chat" target="_blank" rel="noopener">카톡 책 추천 봇 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></p>
     <p><a href="/about.html">책장 소개</a></p>
     <p><a href="https://www.instagram.com/kkariboy42/" target="_blank" rel="noopener">인스타그램 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></p>
     <p><a href="/privacy.html">개인정보처리방침</a></p></div>
@@ -1021,6 +1028,7 @@ function book(title) {
       ${(b.link || b.aladin) ? `<div class="links"><a href="${esc(b.link || b.aladin)}" target="_blank" rel="noopener">${b.link ? esc(b.store || '알라딘') + '에서 보기' : '알라딘에서 구매'} <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>${!b.link ? '<p class="disc">알라딘 링크로 구매하시면 운영자가 소정의 수수료를 받을 수 있습니다.</p>' : ''}</div>` : ''}
     </div></div>
     ${b.excerpt ? `<section class="excerpt"><p class="ex-label">서평 한 토막</p><blockquote>${esc(b.excerpt)}</blockquote><p class="ex-src">— 이프로의 인스타그램 서평에서</p></section>` : ''}
+    ${SECTION !== 'nonfiction' ? `<div class="kakaobox"><a class="kakaobtn" href="https://pf.kakao.com/_pBhxeX/chat" target="_blank" rel="noopener">이런 책 더 추천받기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><span>카카오톡 책 봇이 분위기·취향으로 골라 드립니다 · 무료</span></div>` : ''}
     <div class="cols">
       <section class="col"><h3><span class="dot"></span>스포 없음 <span class="n">${safe.length}</span></h3>
         ${safe.length ? safe.map(postHtml).join('') : '<p class="none">아직 없습니다.</p>'}</section>
@@ -1154,6 +1162,18 @@ document.addEventListener('click', ev => {
   const place = a.closest('.followrow') ? 'btn' : a.closest('.topbar') ? 'nav' : a.closest('footer') ? 'foot' : 'etc';
   const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10).replaceAll('-', '');
   const mark = 'fc-' + place;
+  try { if (localStorage.getItem(mark) === day) return; localStorage.setItem(mark, day); } catch (e) {}
+  for (const key of [mark, mark + '-' + day])
+    try { fetch(`https://abacus.jasoncameron.dev/hit/kkariboy42-bookshelf/${key}`, {keepalive: true}).catch(() => {}); } catch (e) {}
+}, true);
+// 카톡 봇으로 나가는 누름 수(12-01) — 위와 같은 방식, 키는 kc-<자리>. hero = 첫 화면 단추 · book = 책 페이지 상자 · foot = 맨 아래
+document.addEventListener('click', ev => {
+  const a = ev.target.closest && ev.target.closest('a[href*="pf.kakao.com/_pBhxeX"]');
+  if (!a) return;
+  if (!/(^|\.)bookhoster\.co\.kr$|github\.io$/.test(location.hostname)) return;
+  const place = a.closest('.followrow') ? 'hero' : a.closest('.kakaobox') ? 'book' : a.closest('footer') ? 'foot' : 'etc';
+  const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10).replaceAll('-', '');
+  const mark = 'kc-' + place;
   try { if (localStorage.getItem(mark) === day) return; localStorage.setItem(mark, day); } catch (e) {}
   for (const key of [mark, mark + '-' + day])
     try { fetch(`https://abacus.jasoncameron.dev/hit/kkariboy42-bookshelf/${key}`, {keepalive: true}).catch(() => {}); } catch (e) {}
