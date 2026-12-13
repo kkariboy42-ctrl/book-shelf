@@ -7,7 +7,7 @@
   ],
   "country": "일본",
   "rank_best": 2,
-  "rank_weeks": 10
+  "rank_weeks": 11
  },
  "인수세공": {
   "pages": 244,
@@ -54,7 +54,7 @@
   ],
   "country": "일본",
   "rank_best": 1,
-  "rank_weeks": 10
+  "rank_weeks": 12
  },
  "십각관의 살인": {
   "pages": 346,
@@ -1377,7 +1377,7 @@
  "살육에 이르는 병": {
   "country": "일본",
   "rank_best": 11,
-  "rank_weeks": 4
+  "rank_weeks": 5
  },
  "미네르바의 보복": {
   "pages": 396,
@@ -1388,7 +1388,7 @@
   ],
   "country": "일본",
   "rank_best": 3,
-  "rank_weeks": 4
+  "rank_weeks": 5
  },
  "파라오의 밀실": {
   "pages": 372,
@@ -1399,7 +1399,7 @@
   ],
   "country": "일본",
   "rank_best": 2,
-  "rank_weeks": 5
+  "rank_weeks": 6
  },
  "축복하는 요메쿠비": {
   "pages": 540,
@@ -1440,7 +1440,7 @@
    "권영주"
   ],
   "country": "일본",
-  "rank_best": 2,
-  "rank_weeks": 1
+  "rank_best": 1,
+  "rank_weeks": 3
  }
 }

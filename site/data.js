@@ -1,6 +1,114 @@
 window.SHELF = {
- "updated": "2026-12-01",
+ "updated": "2026-12-13",
  "posts": [
+  {
+   "code": "Dg36vDJOLiL",
+   "date": "2026-12-12",
+   "book": "미네르바의 보복",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "첫 시체를 발견하는 사람은, 주인공이 아닙니다."
+  },
+  {
+   "code": "DgyzCiWvaZ2",
+   "date": "2026-12-10",
+   "book": "파라오의 밀실",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "『파라오의 밀실』 읽기 전에 알아 두면 좋은 저울 규칙"
+  },
+  {
+   "code": "DgyxUCuT-wW",
+   "date": "2026-12-10",
+   "book": "파라오의 밀실",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "『파라오의 밀실』 단편 영화 2/3 — 밀실 왕묘의 아침"
+  },
+  {
+   "code": "Dgy3EgcP-rs",
+   "date": "2026-12-10",
+   "book": "미미소기",
+   "video": true,
+   "kind": "카드뉴스",
+   "spoiler": false,
+   "hook": "왜 계단에 연줄이 X자로 묶여 있었을까요?"
+  },
+  {
+   "code": "DgyxMtgzhjM",
+   "date": "2026-12-10",
+   "book": "미미소기",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "미쓰다 신조 『미미소기』 속 서재의 책장입니다."
+  },
+  {
+   "code": "DguQwxHu_cE",
+   "date": "2026-12-05",
+   "book": "입에 대한 앙케트",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "녹음 파일 하나가 재생됩니다. 담력 시험에 갔던 대학생의 목소리입니다."
+  },
+  {
+   "code": "DgtnhTcOXCh",
+   "date": "2026-12-05",
+   "book": "미네르바의 보복",
+   "video": true,
+   "kind": "구조",
+   "spoiler": false,
+   "hook": "이 책의 구조도에는 점을 일부러 찍지 않은 자리가 있습니다."
+  },
+  {
+   "code": "Dgry0ZaOhsO",
+   "date": "2026-12-05",
+   "book": "파라오의 밀실",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "『파라오의 밀실』 단편 영화 1/3 — 마아트의 법정"
+  },
+  {
+   "code": "DgrCruQucOs",
+   "date": "2026-12-05",
+   "book": "미미소기",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "산골 강으로 낚시를 간 사람이 세 번째 통나무 다리를 건넙니다. 더 위로 올라가려면 꼭 건너야 하는 다리였습니다(p.106)."
+  },
+  {
+   "code": "DgpN8Z_upmJ",
+   "date": "2026-12-05",
+   "book": "킬러의 영업술",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "이마에 총구가 닿은 순간, 그는 이 자리를 영업이라고 생각했습니다."
+  },
+  {
+   "code": "Dgod8VhuuDR",
+   "date": "2026-12-05",
+   "book": "미미소기",
+   "video": true,
+   "kind": "작법",
+   "spoiler": false,
+   "hook": "하나, 둘, 셋. 셀수록 불길해지는 책입니다."
+  },
+  {
+   "code": "DgeKtElud72",
+   "date": "2026-11-30",
+   "book": "에이전트 워크플로우",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "AI가 도면을 올리려다 막혔습니다."
+  },
   {
    "code": "DgZChxViW7-",
    "date": "2026-11-30",
@@ -18490,7 +18598,7 @@ window.SHELF = {
     "권영주"
    ],
    "country": "일본",
-   "rank_best": 2
+   "rank_best": 1
   }
  }
 };
