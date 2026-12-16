@@ -1,6 +1,33 @@
 window.SHELF = {
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "posts": [
+  {
+   "code": "Dg9It5eBhmY",
+   "date": "2026-12-14",
+   "book": "파라오의 밀실",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "『파라오의 밀실』의 현왕은 투탕카멘이 아니라 투탕카텐입니다."
+  },
+  {
+   "code": "Dg8jSZvpZMh",
+   "date": "2026-12-14",
+   "book": "파라오의 밀실",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "『파라오의 밀실』 단편 영화 3/3 — 석재를 운반하는 노예 소녀"
+  },
+  {
+   "code": "Dg6ffGFuhbS",
+   "date": "2026-12-13",
+   "book": "미네르바의 보복",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "변호사회관은, 변호사회가 아닙니다."
+  },
   {
    "code": "Dg36vDJOLiL",
    "date": "2026-12-12",
@@ -19150,7 +19177,7 @@ window.SHELF = {
    "slug": "살육에-이르는-병",
    "excerpt": "",
    "country": "일본",
-   "rank_best": 11
+   "rank_best": 9
   },
   "미네르바의 보복": {
    "author": "미키 아키코",

@@ -7,7 +7,7 @@
   ],
   "country": "일본",
   "rank_best": 2,
-  "rank_weeks": 11
+  "rank_weeks": 12
  },
  "인수세공": {
   "pages": 244,
@@ -54,7 +54,7 @@
   ],
   "country": "일본",
   "rank_best": 1,
-  "rank_weeks": 12
+  "rank_weeks": 13
  },
  "십각관의 살인": {
   "pages": 346,
@@ -1376,8 +1376,8 @@
  },
  "살육에 이르는 병": {
   "country": "일본",
-  "rank_best": 11,
-  "rank_weeks": 5
+  "rank_best": 9,
+  "rank_weeks": 6
  },
  "미네르바의 보복": {
   "pages": 396,
@@ -1441,6 +1441,6 @@
   ],
   "country": "일본",
   "rank_best": 1,
-  "rank_weeks": 3
+  "rank_weeks": 4
  }
 }
