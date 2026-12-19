@@ -1,6 +1,24 @@
 window.SHELF = {
- "updated": "2026-12-16",
+ "updated": "2026-12-19",
  "posts": [
+  {
+   "code": "DhAWRvBvPC-",
+   "date": "2026-12-16",
+   "book": "축복하는 요메쿠비",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "『축복하는 요메쿠비』 단편 영화 1/3 — 산의 약속"
+  },
+  {
+   "code": "Dg_6VbyPppC",
+   "date": "2026-12-15",
+   "book": "파라오의 밀실",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "사흘 안에 관으로 못 돌아가면 영원히 떠도는 서기."
+  },
   {
    "code": "Dg9It5eBhmY",
    "date": "2026-12-14",
