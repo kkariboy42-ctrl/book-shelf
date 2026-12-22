@@ -1,6 +1,24 @@
 window.SHELF = {
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "posts": [
+  {
+   "code": "DhKsSBzulmN",
+   "date": "2026-12-19",
+   "book": "미네르바의 보복",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "변호사들이 드나드는 건물, 가장 안쪽 회의실에서 교살 사건이 일어납니다."
+  },
+  {
+   "code": "DhDINuPOlpn",
+   "date": "2026-12-17",
+   "book": "축복하는 요메쿠비",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "『축복하는 요메쿠비』 도구로산 금기 — 가까워지지 않는 신부"
+  },
   {
    "code": "DhAWRvBvPC-",
    "date": "2026-12-16",
