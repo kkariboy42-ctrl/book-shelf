@@ -54,7 +54,7 @@
   ],
   "country": "일본",
   "rank_best": 1,
-  "rank_weeks": 13
+  "rank_weeks": 14
  },
  "십각관의 살인": {
   "pages": 346,
@@ -74,7 +74,9 @@
   "translators": [
    "김은모"
   ],
-  "country": "일본"
+  "country": "일본",
+  "rank_best": 20,
+  "rank_weeks": 1
  },
  "위층의 아내": {
   "pages": 396,
@@ -1377,7 +1379,7 @@
  "살육에 이르는 병": {
   "country": "일본",
   "rank_best": 9,
-  "rank_weeks": 6
+  "rank_weeks": 7
  },
  "미네르바의 보복": {
   "pages": 396,
@@ -1441,6 +1443,6 @@
   ],
   "country": "일본",
   "rank_best": 1,
-  "rank_weeks": 4
+  "rank_weeks": 5
  }
 }

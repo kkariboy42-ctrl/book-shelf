@@ -1,6 +1,33 @@
 window.SHELF = {
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "posts": [
+  {
+   "code": "DhUMDitOXhe",
+   "date": "2026-12-23",
+   "book": "파라오의 밀실",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "고대 이집트에선 사람 사는 집을 돌로 짓지 않았습니다."
+  },
+  {
+   "code": "DhPm3fdhkeG",
+   "date": "2026-12-22",
+   "book": "에이전트 워크플로우",
+   "video": false,
+   "kind": "서평",
+   "spoiler": false,
+   "hook": "에이전트 워크플로우 / 로사장 / 필름(Feelm) / 2026년 9월"
+  },
+  {
+   "code": "Dhh-ZFFuYjs",
+   "date": "2026-12-19",
+   "book": "축복하는 요메쿠비",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "『축복하는 요메쿠비』 단편 영화 2/3 — 혼례의 밤"
+  },
   {
    "code": "DhKsSBzulmN",
    "date": "2026-12-19",
@@ -16350,7 +16377,8 @@ window.SHELF = {
    "translators": [
     "김은모"
    ],
-   "country": "일본"
+   "country": "일본",
+   "rank_best": 20
   },
   "위층의 아내": {
    "author": "프리다 맥파든",
@@ -19343,13 +19371,13 @@ window.SHELF = {
    "cover": "covers/8a142dcc6c.jpg",
    "publisher": "필름(Feelm)",
    "aladin": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=401733993",
-   "rating": null,
+   "rating": 5.0,
    "plus": false,
    "gajebon": false,
    "genre": "소설",
    "deep": true,
    "slug": "에이전트-워크플로우",
-   "excerpt": "",
+   "excerpt": "AI 와 함께 일한다면 반드시 읽어야할 책입니다. 막연하게만 느껴졌던 AI 와 함께 일하는 것에 대한 생각을 정리할 수 있는 책입니다. 약 360페이지, 프롤로그와 에필로그 사이에 7개의 장이 있습니다. 1장 AI를 쓸수록 일이 늘어나는 사람 2장 STORY 3장 WHY 4장 NATIVE 5장 CYCLE 6장 SYNC 7장 THINK 2장부터 5장까지의 STORY, WHY, NATIVE, CYCLE 네 가지가 이 책의 틀인 SYNC CODE입니다. 이 책은 매뉴얼이 아니라 이야기로 쓰였습니다. 이런 이유로 책의 가독성이 생각보다 좋습니다.",
    "pages": 364,
    "pubdate": "2026-09-16",
    "country": "한국"
