@@ -19253,7 +19253,7 @@ window.SHELF = {
    "rank_best": 10
   },
   "705": {
-   "author": "객실로 내놓습니다.",
+   "author": "도야마 가오루",
    "cover": "covers/4a47d2983c.jpg",
    "publisher": "허밍북스",
    "aladin": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=402772113",
@@ -19374,7 +19374,7 @@ window.SHELF = {
    "rating": 5.0,
    "plus": false,
    "gajebon": false,
-   "genre": "소설",
+   "genre": "비소설",
    "deep": true,
    "slug": "에이전트-워크플로우",
    "excerpt": "AI 와 함께 일한다면 반드시 읽어야할 책입니다. 막연하게만 느껴졌던 AI 와 함께 일하는 것에 대한 생각을 정리할 수 있는 책입니다. 약 360페이지, 프롤로그와 에필로그 사이에 7개의 장이 있습니다. 1장 AI를 쓸수록 일이 늘어나는 사람 2장 STORY 3장 WHY 4장 NATIVE 5장 CYCLE 6장 SYNC 7장 THINK 2장부터 5장까지의 STORY, WHY, NATIVE, CYCLE 네 가지가 이 책의 틀인 SYNC CODE입니다. 이 책은 매뉴얼이 아니라 이야기로 쓰였습니다. 이런 이유로 책의 가독성이 생각보다 좋습니다.",

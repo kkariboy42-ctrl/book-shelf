@@ -5,6 +5,7 @@
 서재 권수·잠긴 방 권수·「불 켜진 방 하나」(가장 최근에 바뀐 방)는 화면에서 data.js 로 채운다(index.html).
 사건실 글은 issue.json 의 "puzzle": {"page": 12, "teaser": "한두 문장"} — 정답은 어디에도 적지 않는다.
 구역 이름은 꼭 <section class="proof" id="rooms"> — static_pages._page 가 이 꼴을 다른 페이지에서 걷어 낸다.
+투표실 = vote_page.room() — 투표 기간에는 여기만 불을 켠다.
 색 규칙: 주황 = 불 켜진 방 하나와 강조, 진홍 = 결말(스포)에만.
 """
 import datetime, glob, html, os, re
@@ -32,7 +33,7 @@ def _rank_day(label, old):
 
 def section(site_dir, old=""):
     """방 구역 HTML. 순위나 월간지 재료를 못 읽으면(드라이브가 안 붙은 때) 지난번 구역을 그대로 돌려준다."""
-    import ranking_page, zine_page
+    import ranking_page, zine_page, vote_page
     weeks, issues = ranking_page.load_weeks(), zine_page._issues()
     if not weeks or not issues:
         print("  ⚠ 첫 화면 방: 순위·월간지 재료를 못 읽어 지난번 것을 그대로 둔다")
@@ -46,7 +47,7 @@ def section(site_dir, old=""):
     teaser = pz.get("teaser") or f'월간 책호스터 {no}호에 직접 지은 추리 퍼즐을 실었습니다'
     return f'''
 <section class="proof" id="rooms" aria-label="저택 안내">
-  <a class="room lib" style="--i:1" href="#shelf" data-new="shelf"><h2>서재</h2><p>추리·미스터리·호러 <span id="lib-n"></span>권, 별점순으로 꽂았습니다</p><span class="stack" id="lib-stack"></span></a>
+  <a class="room lib" style="--i:1" href="#shelf" data-new="shelf"><h2>서재</h2><p>추리·미스터리·호러 <span id="lib-n"></span>권, 별점순으로 꽂았습니다</p><span class="stack" id="lib-stack"></span></a>{vote_page.room()}
   <a class="room vault" style="--i:5" href="/?mark=스포+콘텐츠+있음#shelf"><h2>잠긴 방</h2><p><span id="vault-n"></span><br>다 읽은 분만 들어오십시오</p>{KEY}{door("44%")}</a>
   <a class="room rankroom" style="--i:4" href="/ranking/" data-new="{_rank_day(wk["label"], old)}"><h2>순위실</h2><p>{e(wk["label"])}<br>알라딘 일본 미스터리</p><span class="shot">{img}<span>1위<br>{e(top["short"])}</span></span>{door("30%")}</a>
   <a class="room zineroom" style="--i:3" href="/zine/{no}/" data-new="{e(z.get("date", ""))}"><h2>편집실</h2><p>월간 책호스터<br>{e(z.get("issue_label", ""))} {e(z.get("title", ""))}</p><span class="shot"><img src="/zine/{no}/cover.webp" alt=""><span>{pages}쪽<br>전부 무료</span></span>{door("16%")}</a>

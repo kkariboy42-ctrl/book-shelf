@@ -1,0 +1,16 @@
+# 「올해의 미스터리」 투표 서버. 배포: book-qa-bot/worker 의 wrangler 로 이 파일을 --config 로 준다(../README.md)
+name = "book-shelf-vote"
+main = "index.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "book-shelf-vote"
+database_id = "51e1e2b2-d38b-497f-8425-65e1076befd6"
+
+[triggers]
+crons = ["0 15 20 1 *"]   # 1월 21일 0시(한국 시각)
+
+[observability]
+enabled = false           # 접속 기록을 남기지 않는다

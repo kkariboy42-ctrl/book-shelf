@@ -690,6 +690,21 @@ body:has(.search:not(:placeholder-shown)) .bar{margin-top:32px}
 .caseroom{grid-column:10/13;grid-row:2}
 .botroom{grid-column:10/13;grid-row:3;margin:0;order:0;gap:0}
 .botroom.followrow{align-items:flex-start;flex-wrap:nowrap}
+/* 투표실 */
+.voteroom{grid-column:1/-1;flex-direction:row;align-items:center;gap:8px 36px;padding:22px 26px}
+.room.voteroom h2{font:400 clamp(26px,3vw,42px)/1.1 var(--disp);letter-spacing:0;margin:0}
+.voteroom p{flex:1}
+.wins{display:flex;gap:8px}
+.wins i{width:44px;height:60px;background:var(--night);position:relative}
+.wins i::before,.wins i::after{content:"";position:absolute;background:var(--lamp)}
+.wins i::before{left:50%;top:0;bottom:0;width:2px}.wins i::after{top:46%;left:0;right:0;height:2px}
+@media (min-width:721px){
+  #rooms:has(.voteroom) .voteroom{grid-row:2}
+  #rooms:has(.voteroom) :is(.vault,.rankroom,.zineroom){grid-row:3/5}
+  #rooms:has(.voteroom) .caseroom{grid-row:3}
+  #rooms:has(.voteroom) .botroom{grid-row:4}
+}
+@media (max-width:720px){.voteroom{flex-wrap:wrap;gap:8px 16px}.room.voteroom h2{width:100%}.wins i{width:30px;height:42px}}
 /* 불 켜진 방 · 손을 대면 불이 켜진다 */
 .room.lit,a.room:hover,a.room:focus-visible{background:var(--lamp);color:var(--night)}
 .room.lit p,a.room:hover p,a.room:focus-visible p{color:#3a1f04}
@@ -969,6 +984,7 @@ html body .chg.up{color:#080f2b;background:#9fd8ff}html body .chg.down{color:#ff
     <p><a href="/">책장 처음으로</a></p>
     <p><a href="/ranking/">알라딘 주간 순위</a></p>
     <p><a href="/zine/">월간 책호스터</a></p>
+    <p><a href="/vote/">2026 올해의 미스터리 투표</a></p>
     <p><a href="https://pf.kakao.com/_pBhxeX/chat" target="_blank" rel="noopener">카톡 책 추천 봇 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></p>
     <p><a href="/about.html">책장 소개</a></p>
     <p><a href="https://www.instagram.com/kkariboy42/" target="_blank" rel="noopener">인스타그램 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></p>
@@ -979,7 +995,7 @@ html body .chg.up{color:#080f2b;background:#9fd8ff}html body .chg.down{color:#ff
     <p class="visits">오늘 방문 <b data-visit="today">–</b> · 전체 방문 <b data-visit="total">–</b></p></div>
 </div></footer>
 <script>window.BOOK = "나도라키의 머리";</script>
-<script src="/data.js?v=a9b2d1fe00"></script>
+<script src="/data.js?v=7457ad4d7c"></script>
 <script>
 const D = window.SHELF, app = document.getElementById('app'), q = document.getElementById('q');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -1022,7 +1038,11 @@ const nSpoil = b => ((D.notes && D.notes[b.title]) || []).length + b.posts.filte
     document.getElementById('vault-n').textContent = `책 ${shelf.filter(nSpoil).length}권의 결말·복선·트릭`;  // 눌러서 나오는 목록과 같은 셈
     // 불은 하나만 — 가장 최근에 바뀐 방
     const day = r => r.dataset.new === 'shelf' ? shelf.reduce((m, b) => (b.last || '') > m ? b.last : m, '') : r.dataset.new;
-    [...document.querySelectorAll('.room[data-new]')].sort((a, b) => day(b) < day(a) ? -1 : day(b) > day(a) ? 1 : 0)[0]?.classList.add('lit');
+    const vr = document.querySelector('.voteroom');  // 투표 기간에는 투표실에만 불을 켠다
+    const voting = vr && Date.now() < Date.parse(vr.dataset.closes);
+    if (vr && !voting) vr.querySelector('p').textContent = '투표를 마쳤습니다. 결과는 1월 20일에 발표합니다.';
+    if (voting) vr.classList.add('lit');
+    else [...document.querySelectorAll('.room[data-new]')].sort((a, b) => day(b) < day(a) ? -1 : day(b) > day(a) ? 1 : 0)[0]?.classList.add('lit');
   }
 }
 function cardHtml(b) {

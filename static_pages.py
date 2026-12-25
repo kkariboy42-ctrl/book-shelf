@@ -181,6 +181,10 @@ def build(data, site_dir):
     import zine_page
     urls[2:2] = zine_page.build(template, site_dir, books, _page)
 
+    # 독자 투표(/vote/) — vote/2026.json
+    import vote_page
+    urls[2:2] = vote_page.build(template, site_dir)
+
     new_rooms = rooms.section(site_dir, old_rooms.group(0))
     home = rooms.SECTION.sub(lambda m: new_rooms, home, count=1)
     open(tpl_path, "w", encoding="utf-8").write(home.replace('<script src="/data.js"></script>', vtag))

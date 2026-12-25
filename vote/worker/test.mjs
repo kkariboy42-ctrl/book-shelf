@@ -1,0 +1,24 @@
+// 서버 시험: node test.mjs <주소> <Origin> — 표를 실제로 넣으므로 로컬이나 공개 전에만 쓴다
+import cfg from "../2026.json" with { type: "json" };
+const [url, origin] = process.argv.slice(2); let bad = 0;
+const id = cfg.books.map(b => b.id), dev = () => crypto.randomUUID();
+const post = (b, o = origin, ip) => fetch(url, { method: "POST", headers: { "Content-Type": "application/json", Origin: o, ...(ip ? { "CF-Connecting-IP": ip } : {}) }, body: typeof b === "string" ? b : JSON.stringify(b) });
+const want = async (name, r, st, code) => { r = await r; const j = await r.json(); const g = r.status === st && j.code === code; if (!g) bad++; console.log(g ? "통과" : "실패", name, r.status, j.code); };
+const me = dev();
+await want("한 권", post({ device: me, picks: [{ id: id[0] }] }), 200, "saved");
+await want("고쳐 쓰기(세 권·직접 적기)", post({ device: me, picks: [{ id: id[1] }, { id: id[2] }, { t: " 시험 <b>제목 " }] }), 200, "saved");
+await want("네 권", post({ device: dev(), picks: id.slice(0, 4).map(x => ({ id: x })) }), 400, "bad");
+await want("빈 표", post({ device: dev(), picks: [] }), 400, "bad");
+await want("같은 책 두 번", post({ device: dev(), picks: [{ id: id[0] }, { id: id[0] }] }), 400, "bad");
+await want("직접 적기 띄어쓰기만 다른 같은 책", post({ device: dev(), picks: [{ t: "가 나" }, { t: "가나" }] }), 400, "bad");
+await want("없는 번호", post({ device: dev(), picks: [{ id: "1" }] }), 400, "bad");
+await want("이상한 브라우저 번호", post({ device: "x' OR 1=1", picks: [{ id: id[0] }] }), 400, "bad");
+await want("깨진 자료", post("{"), 400, "bad");
+await want("너무 긴 자료", post("x".repeat(3000)), 400, "bad");
+await want("다른 사이트에서", post({ device: dev(), picks: [{ id: id[0] }] }, "https://example.com"), 403, "origin");
+await want("읽기 시도", fetch(url, { headers: { Origin: origin } }), 405, "none");
+const o = await fetch(url, { method: "OPTIONS", headers: { Origin: origin } }); if (o.status !== 204 || o.headers.get("access-control-allow-origin") !== origin) { bad++; console.log("실패 사전 확인"); } else console.log("통과 사전 확인");
+const many = (await Promise.all(Array.from({ length: 14 }, () => post({ device: dev(), picks: [{ id: id[3] }] })))).map(r => r.status);
+const n = many.filter(s => s === 200).length; console.log(n === 9 ? "통과" : "실패", "같은 주소 하루 10장(앞의 1장 포함)", many.join(" ")); if (n !== 9) bad++;
+await want("한도 뒤에도 내 표는 고칠 수 있음", post({ device: me, picks: [{ id: id[5] }] }), 200, "saved");
+console.log(bad ? `실패 ${bad}` : "모두 통과"); process.exit(bad ? 1 : 0);

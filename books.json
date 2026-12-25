@@ -1635,7 +1635,7 @@
   "genre": "소설"
  },
  "705": {
-  "author": "객실로 내놓습니다.",
+  "author": "도야마 가오루",
   "cover": "covers/4a47d2983c.jpg",
   "publisher": "허밍북스",
   "aladin": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=402772113",
@@ -1723,7 +1723,8 @@
   "rating": 5.0,
   "plus": false,
   "gajebon": false,
-  "genre": "소설"
+  "genre": "비소설",
+  "genre_fixed": "비소설"
  },
  "킬러의 영업술": {
   "author": "노미야 유",
