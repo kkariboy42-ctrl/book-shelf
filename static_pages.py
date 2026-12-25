@@ -77,6 +77,10 @@ def build(data, site_dir):
     # 첫 화면에 지난번 구워 둔 정적 목록(<!--home-static-->)은 걷어 내고 빈 틀로 쓴다
     template = re.sub(r'<div class="wrap" id="app">.*?<!--/home-static--></div>', '<div class="wrap" id="app"></div>',
                       template, count=1, flags=re.S)
+    # 첫 화면 평면도의 방들은 구울 때마다 새로 채운다(rooms.py) — 순위·월간지를 다 구운 뒤 맨 끝에서
+    import rooms
+    old_rooms = rooms.SECTION.search(template)
+    assert old_rooms, "index.html 에 <section class=\"proof\" id=\"rooms\"> 가 있어야 한다"
     assert '<script src="/data.js"></script>' in template, "index.html 이 /data.js 를 절대 경로로 불러야 한다"
     e = html.escape
     books = data["books"]
@@ -168,7 +172,6 @@ def build(data, site_dir):
     home_static = "".join(f"<h2>{h}</h2><ul>{''.join(li(x) for x in xs)}</ul>" for h, xs in secs if xs)
     home = template.replace('<div class="wrap" id="app"></div>',
                             f'<div class="wrap" id="app"><!--home-static--><nav aria-label="책 목록">{home_static}</nav><!--/home-static--></div>', 1)
-    open(tpl_path, "w", encoding="utf-8").write(home.replace('<script src="/data.js"></script>', vtag))
 
     # 알라딘 주간 순위 탭(/ranking/) — aladin-weekly 가 매주 남기는 data.json 으로
     import ranking_page
@@ -177,6 +180,10 @@ def build(data, site_dir):
     # 월간 책호스터 탭(/zine/ · /zine/<호>/) — 저장소의 zine/<호>/ 폴더(issue.json + PDF)로. 다음 호는 폴더만 더한다
     import zine_page
     urls[2:2] = zine_page.build(template, site_dir, books, _page)
+
+    new_rooms = rooms.section(site_dir, old_rooms.group(0))
+    home = rooms.SECTION.sub(lambda m: new_rooms, home, count=1)
+    open(tpl_path, "w", encoding="utf-8").write(home.replace('<script src="/data.js"></script>', vtag))
 
     from urllib.parse import quote
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

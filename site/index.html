@@ -14,7 +14,8 @@
 <meta property="og:locale" content="ko_KR">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4603053849596220" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
 <style>
 :root{
@@ -23,16 +24,6 @@
   --shadow:0 1px 2px rgba(30,22,14,.06),0 8px 24px rgba(30,22,14,.08);
   --shadow-lg:0 2px 4px rgba(30,22,14,.08),0 18px 40px rgba(30,22,14,.14);
   --serif:'Noto Serif KR',Georgia,serif; --sans:Pretendard,system-ui,-apple-system,sans-serif;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#100f0d; --surface:#1a1815; --surface-2:#151311; --ink:#f1ebe1; --ink-2:#d6cec2; --muted:#9d9487; --line:#2d2924;
-  --accent:#e48b76; --accent-soft:#35211c; --gold:#dcaa4a; --spoil:#0a0908; --spoil-ink:#f1ebe1; --ok:#5fbf8c;
-  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); --shadow-lg:0 2px 4px rgba(0,0,0,.45),0 18px 40px rgba(0,0,0,.5);
-}}
-:root[data-theme="dark"]{
-  --bg:#100f0d; --surface:#1a1815; --surface-2:#151311; --ink:#f1ebe1; --ink-2:#d6cec2; --muted:#9d9487; --line:#2d2924;
-  --accent:#e48b76; --accent-soft:#35211c; --gold:#dcaa4a; --spoil:#0a0908; --spoil-ink:#f1ebe1; --ok:#5fbf8c;
-  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); --shadow-lg:0 2px 4px rgba(0,0,0,.45),0 18px 40px rgba(0,0,0,.5);
 }
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -225,16 +216,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
   --accent:#9b2c1f; --accent-soft:#f4e7e2; --gold:#b8862b; --band:#1c1a17; --band-ink:#f4efe6; --band-muted:#a9a296;
   --shadow:0 1px 0 rgba(20,18,16,.04); --shadow-lg:0 14px 34px -12px rgba(20,18,16,.28);
   --spring:linear(0, .009, .035 2.1%, .141 4.4%, .723 12.9%, .938 16.7%, 1.017 19.4%, 1.067, 1.089 26.9%, 1.079, 1.049 36.4%, .994 50.5%, .991 58.4%, 1.001 77.8%, 1);
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#12110f; --surface:#191815; --surface-2:#1f1d1a; --ink:#f2ede4; --ink-2:#d4cdc1; --muted:#9a938a; --line:#2e2a25;
-  --accent:#e08a74; --accent-soft:#33211c; --gold:#d9a94e; --band:#0b0a09; --band-ink:#f2ede4; --band-muted:#8f887d;
-  --shadow:0 1px 0 rgba(0,0,0,.3); --shadow-lg:0 14px 34px -12px rgba(0,0,0,.7);
-}}
-:root[data-theme="dark"]{
-  --bg:#12110f; --surface:#191815; --surface-2:#1f1d1a; --ink:#f2ede4; --ink-2:#d4cdc1; --muted:#9a938a; --line:#2e2a25;
-  --accent:#e08a74; --accent-soft:#33211c; --gold:#d9a94e; --band:#0b0a09; --band-ink:#f2ede4; --band-muted:#8f887d;
-  --shadow:0 1px 0 rgba(0,0,0,.3); --shadow-lg:0 14px 34px -12px rgba(0,0,0,.7);
 }
 body{line-height:1.7;letter-spacing:-.003em}
 
@@ -622,6 +603,347 @@ a{text-underline-offset:.22em;text-decoration-thickness:1px}
   .navr .navlink::before{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:var(--ig) center/contain no-repeat;mask:var(--ig) center/contain no-repeat}
 }
 :root{--ig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Crect x='3' y='3' width='18' height='18' rx='5'/%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Ccircle cx='17.5' cy='6.5' r='1' fill='black'/%3E%3C/svg%3E")}
+
+/* ─── 2026-12-25 「밤의 저택 평면도」 ───────────────────────────
+   본격 미스터리 책 앞에 실리는 저택 평면도를 사이트의 뼈대로 쓴다.
+   · 벽 = 밝고 굵은 선, 방 = 남색, 불 켜진 방 = 주황(가장 최근에 바뀐 방 하나), 잠긴 방 = 진홍(결말)
+   · 진홍은 스포 표시에만, 주황은 「불이 켜짐」에만 쓴다
+   · 큰 글자는 벽처럼 두꺼운 Gasoek One(40px 이상에만), 그 밖은 Pretendard
+*/
+:root{
+  color-scheme:dark;
+  --night:#080f2b; --bg:#13214f; --surface:#1d2f69; --surface-2:#0d1839; --ink:#f3f5fc; --ink-2:#d3daee; --muted:#a5b1d6; --line:#35488a;
+  --wall:#dde4f6; --lamp:#ff8f1f; --lock:#a8123a;
+  --accent:#ff8f1f; --on-accent:#080f2b; --accent-soft:#283c7c; --gold:#ff8f1f; --spoil:#a8123a; --spoil-ink:#fff; --ok:#9fd8ff;
+  --band:#080f2b; --band-ink:#f3f5fc; --band-muted:#a5b1d6;
+  --shadow:none; --shadow-lg:0 14px 30px -14px rgba(3,7,24,.8);
+  --serif:Pretendard,system-ui,sans-serif; --disp:'Gasoek One',Pretendard,system-ui,sans-serif; --w:10px;
+}
+body{background:var(--bg)}
+::selection{background:var(--lamp);color:var(--night)}
+html{scrollbar-color:var(--wall) var(--night);accent-color:var(--lamp)}
+:focus-visible,.hero :focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+.wrap{max-width:1240px}
+
+/* 상단 바 */
+.topbar{background:var(--night);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:0}
+.topbar .wrap{height:64px}
+.mark{width:30px;height:30px;border-radius:0;background:var(--lamp);color:var(--night);border:3px solid var(--wall);position:relative;font-size:0}
+.mark::before,.mark::after{content:"";position:absolute;background:var(--night)}
+.mark::before{left:50%;top:0;bottom:0;width:2px;margin-left:-1px}
+.mark::after{top:50%;left:0;right:0;height:2px;margin-top:-1px}
+.wordmark{font:800 18px/1.2 var(--sans);letter-spacing:-.02em}
+.wordmark small{color:var(--muted);font-size:13px}
+.sec{background:none;border:0;padding:0;gap:4px;border-radius:0}
+.sec a{font:700 15px var(--sans);color:var(--ink-2);border-radius:0;padding:8px 12px;min-height:44px}
+.sec a:hover{color:var(--lamp)}
+.sec a.on{background:var(--lamp);color:var(--night)}
+.navlink{border:0;background:none;color:var(--ink-2);font-size:15px;border-radius:0;padding:8px 6px}
+.navlink:hover{color:var(--lamp)}
+
+/* ── 첫 화면 = 평면도 ── */
+.hero{background:var(--night);padding:28px 0 56px;color:var(--ink)}
+.hero::after{display:none}
+.plan{max-width:1280px}
+.plan-in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--w);padding:var(--w);background:var(--wall);overflow:hidden}
+#rooms{display:contents}
+.room{position:relative;background:var(--bg);color:var(--ink);padding:26px 26px 24px;text-decoration:none;display:flex;flex-direction:column;min-width:0;transition:background-color .35s ease-out,color .2s ease-out}
+.room h2{font:800 clamp(24px,2.1vw,30px)/1.15 var(--sans);letter-spacing:-.03em;margin:0 0 8px}
+.room p{margin:0;font-size:15px;line-height:1.55;color:var(--ink-2)}
+.hall{grid-column:1/8;padding:44px 44px 40px;justify-content:center}
+.hero h1{font:400 clamp(40px,5.1vw,70px)/1.1 var(--disp);letter-spacing:-.01em;max-width:none;margin:0 0 20px;color:var(--ink)}
+.hero .sub{color:var(--ink-2);font-size:17px;max-width:44ch;margin:0 0 24px}
+.hero .searchbox{max-width:none}
+.hero .search{background:var(--ink);color:var(--night);border:0;border-radius:0;padding:17px 18px 17px 48px;font-size:17px;box-shadow:none}
+.hero .search::placeholder{color:#525d80}
+.hero .search{color-scheme:light}
+/* 찾는 동안에는 평면도를 접어 결과가 바로 보이게 한다 */
+.plan-in:has(.search:not(:placeholder-shown)) #rooms,.plan-in:has(.search:not(:placeholder-shown)) .door{display:none}
+.plan-in:has(.search:not(:placeholder-shown)) .hall{grid-column:1/-1}
+.plan-in:has(.search:not(:placeholder-shown)) :is(.sub,.followrow){display:none}
+body:has(.search:not(:placeholder-shown)) .bar{margin-top:32px}
+.hero .search:focus{outline:4px solid var(--lamp);outline-offset:0}
+.hero .searchbox svg{color:var(--night);left:17px}
+.followrow{margin:18px 0 0;order:5;gap:8px 18px}
+.followrow span{color:var(--muted)}
+.followbtn,.kakaobtn{border-radius:0;font-size:15px;padding:12px 16px}
+.followbtn{background:none;color:var(--lamp);padding:8px 0;text-decoration:underline;text-decoration-thickness:2px}
+.followbtn:hover{color:var(--ink);filter:none}
+/* 서재 */
+.lib{grid-column:8/13;padding-bottom:0;overflow:hidden;min-height:380px}
+.lib .stack{margin:auto -26px 0;padding:26px 26px 0;display:flex;align-items:flex-end;gap:7px;height:390px;border-bottom:0}
+.lib .stack img{flex:1 1 0;min-width:0;height:100%;object-fit:cover;object-position:left center;display:block;transition:flex-grow .5s cubic-bezier(.2,.8,.2,1)}
+.lib .stack img:nth-child(3n+2){height:91%}.lib .stack img:nth-child(4n){height:96%}
+.lib .stack img:first-child,.lib .stack:hover img:hover{flex-grow:7}
+.lib .stack:hover img:first-child:not(:hover){flex-grow:1}
+/* 잠긴 방 */
+.vault{grid-column:1/4;grid-row:2/4;background:var(--lock);color:#fff;min-height:330px}
+.vault p{color:#ffdfe7}
+.vault .key{width:92px;height:92px;margin:auto 0 0;color:#fff}
+/* 순위·월간지 */
+.rankroom{grid-column:4/7;grid-row:2/4}
+.zineroom{grid-column:7/10;grid-row:2/4}
+.room .shot{margin:auto 0 0;padding-top:18px;display:flex;gap:16px;align-items:flex-end}
+.room .shot img{width:128px;height:auto;display:block;flex:none}
+.room .shot span{font-weight:700;font-size:15px;line-height:1.4;color:inherit}
+/* 사건실·안내실 */
+.caseroom{grid-column:10/13;grid-row:2}
+.botroom{grid-column:10/13;grid-row:3;margin:0;order:0;gap:0}
+.botroom.followrow{align-items:flex-start;flex-wrap:nowrap}
+/* 불 켜진 방 · 손을 대면 불이 켜진다 */
+.room.lit,a.room:hover,a.room:focus-visible{background:var(--lamp);color:var(--night)}
+.room.lit p,a.room:hover p,a.room:focus-visible p{color:#3a1f04}
+.vault:hover,.vault:focus-visible{background:#c71c4a!important;color:#fff!important}
+.vault:hover p,.vault:focus-visible p{color:#fff!important}
+/* 문: 벽을 뚫은 자리 + 열리는 자국(사분원) */
+.door{position:absolute;width:58px;height:58px;pointer-events:none;color:inherit}
+.door::before{content:"";position:absolute;background:inherit;background-color:var(--bg)}
+.door svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;opacity:.55}
+.door.r{right:0;top:var(--at,60%)}.door.r::before{left:100%;top:0;width:var(--w);height:58px}
+.door.b{bottom:0;left:var(--at,60%)}.door.b::before{top:100%;left:0;height:var(--w);width:58px}
+/* 들어서면 등불이 방을 차례로 훑고 지나간다 — 한 번만 */
+@media (prefers-reduced-motion:no-preference){
+  #rooms .room{animation:lamp 1s ease-out backwards;animation-delay:calc(var(--i)*.16s)}
+  @keyframes lamp{0%{background-color:var(--night)}35%{background-color:var(--lamp);color:var(--night)}}
+}
+/* 순위·월간지·비소설 머리는 방 하나 */
+.plan-in>.hall:only-child{grid-column:1/-1}
+.plan-in>.hall:only-child .door{display:none}
+#shelf{scroll-margin-top:84px}
+.zpages li{scroll-margin-top:84px}
+.three{display:none;width:112px;margin:auto 0 0;padding-top:16px}
+
+/* ── 본문 ── */
+main{padding:0 0 96px}
+.newsec,.deepsec{background:none;border:0;margin:0;padding:72px 0 0}
+.new-h,.deep-h{margin:0 0 26px;gap:8px 18px}
+.new-h h2,.deep-h h2{font:400 clamp(28px,3.6vw,44px)/1.1 var(--disp);letter-spacing:0}
+.new-h span,.deep-h span{font-size:15px}
+.new-list{grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:0 36px}
+.npost{border:0;border-top:2px solid var(--wall);border-radius:0;background:none;padding:18px 0 24px;grid-template-columns:78px 1fr;gap:18px}
+.npost:hover h3{color:var(--lamp)}
+.npost .cover{border-radius:0}
+.npost h3{font:700 18px/1.35 var(--sans);white-space:normal}
+.npost p{font-size:15px}
+.npost .top{font-size:13px}
+.npost .top .new{color:var(--night);background:var(--lamp);padding:1px 7px}
+.chip{background:none;color:var(--lamp);padding:0;border-radius:0}
+.cover{border-radius:0;box-shadow:none;background:var(--surface);transition:none}
+.cover::after{box-shadow:none}
+.cover .ph{color:var(--ink)}
+.book:hover .cover{transform:none;box-shadow:0 0 0 6px var(--lamp)}
+.book h3{font:700 16px/1.4 var(--sans);margin-top:14px}
+.book:hover h3{color:var(--lamp)}
+.meta{font-size:14px}
+.meta.cnt b{color:var(--ink)}
+.deep{border:0;background:var(--accent-soft);color:var(--ink);border-radius:0;padding:2px 7px;font-size:12px}
+.deep.gj{border:0;background:var(--surface-2);color:var(--muted)}
+.stars{letter-spacing:0;font-size:14px}
+.plus{color:inherit}
+.rgroup .plus,.plus{color:var(--lamp)}
+
+.bar{border-bottom:0;margin:84px 0 22px}
+.tabs{gap:24px}
+.tabs button{font:700 17px var(--sans);color:var(--muted);min-height:44px;border-bottom-width:4px}
+.tabs.sort button{font-size:15px}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--lamp)}
+.fbar{margin:0 0 28px}
+.ftoggle{border-radius:0;border:2px solid var(--wall);background:none;color:var(--ink);padding:10px 16px;font-size:15px}
+.ftoggle:hover,.ftoggle[aria-expanded="true"]{background:var(--wall);color:var(--night);border-color:var(--wall)}
+.ftoggle b{color:var(--on-accent);border-radius:0}
+.fcount{font-size:15px}
+.fpanel{border-radius:0;border:0;background:var(--surface-2);padding:10px 24px}
+.fl{font-size:14px;color:var(--ink-2)}
+.fchip,.fv select{border-radius:0;border:0;background:var(--surface);color:var(--ink);font-size:14px;min-height:36px}
+.fchip span{color:var(--muted)}
+.fchip:hover:not(:disabled){background:var(--wall);color:var(--night)}
+.fchip:hover:not(:disabled) span{color:inherit}
+.fchip.on{background:var(--lamp);color:var(--night)}
+
+/* 별점마다 방 하나 — 벽에 문이 나 있다 */
+.rgroup{position:relative;border:var(--w) solid var(--wall);padding:40px 40px 48px;margin:0 0 calc(var(--w)*-1)}
+.rgroup::before{content:"";position:absolute;bottom:calc(var(--w)*-1);left:64px;width:84px;height:var(--w);background:var(--bg);z-index:1}
+.rgroup:nth-of-type(even)::before{left:auto;right:96px}
+.rgroup:last-of-type::before{display:none}
+.rh{font:700 18px/1.3 var(--sans);letter-spacing:0;gap:6px 18px;margin-bottom:34px;align-items:center}
+.rh .num{font:400 clamp(72px,9vw,124px)/.8 var(--disp);letter-spacing:0}
+.rh .st{font-size:18px}
+.rh .n,.rh .sub{font-size:15px;color:var(--muted)}
+.rgroup.plus{background:var(--lamp);color:var(--night);margin:0 0 calc(var(--w)*-1);padding:44px 40px 52px}
+.rgroup.plus::before{background:var(--lamp)}
+.rgroup.plus .rh,.rgroup.plus .rh .num,.rgroup.plus .book h3,.rgroup.plus .stars,.rgroup.plus .st,.rgroup.plus .plus,.rgroup.plus .meta.cnt b{color:var(--night)}
+.rgroup.plus .rh .sub,.rgroup.plus .rh .n,.rgroup.plus .meta{color:#3d2206}
+.rgroup.plus .deep{background:var(--night);color:var(--lamp)}
+.rgroup.plus .book:hover .cover{box-shadow:0 0 0 6px var(--night)}
+.grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:40px 26px}
+.empty{font-size:17px;color:var(--ink-2);padding:72px 0}
+
+/* ── 책 페이지 ── */
+.back{color:var(--ink-2);font-size:15px;margin:28px 0 20px;min-height:44px}
+.back:hover{color:var(--lamp)}
+.bookhead{position:relative;background:var(--night);border:var(--w) solid var(--wall);margin:0 0 56px;padding:44px;grid-template-columns:260px 1fr;gap:48px;align-items:center}
+.bookhead h2{font:400 clamp(36px,5.4vw,72px)/1.08 var(--disp);letter-spacing:0;text-wrap:balance}
+.bookhead .stars.big{font-size:26px;margin:14px 0 12px}
+.bookhead .meta{font-size:17px;color:var(--ink-2)}
+.bookhead .links a{border-radius:0;background:var(--lamp);color:var(--night);font-size:15px;padding:13px 18px}
+.bookhead .links a:hover{background:var(--ink)}
+.disc{font-size:13px}
+.kakaobox{border:0;border-radius:0;background:var(--surface-2);padding:20px 24px;margin:0 0 56px}
+.kakaobox span{font-size:15px;color:var(--ink-2)}
+.excerpt,.rpanel,dialog.warn{
+  --bg:#eef1f9;--surface:#fcfdff;--surface-2:#e4e9f5;--ink:#0c1330;--ink-2:#2a3457;--muted:#58648a;--line:#ccd4e8;
+  --accent:#a8123a;--on-accent:#fff;--accent-soft:#f8dfe6;--gold:#9a4a00;color:var(--ink);background:var(--surface)}
+.excerpt{border:0;padding:44px 48px 40px;margin:0 0 0}
+.excerpt::before{display:none}
+.excerpt+.kakaobox{margin-top:0}
+.ex-label{font:700 15px/1.2 var(--sans);letter-spacing:0;color:var(--muted)}
+.excerpt blockquote{font:500 clamp(18px,1.9vw,22px)/1.8 var(--sans);letter-spacing:-.01em;max-width:44em}
+.ex-src{font-size:14px}
+.col h3{font:800 25px/1.2 var(--sans);letter-spacing:-.03em;margin-bottom:22px}
+.col h3 .n{font-size:16px}
+.dot{width:16px;height:16px;border-radius:0;background:var(--lamp)}
+.col.spoil .dot{background:var(--lock)}
+.post{background:var(--surface);border:0;border-radius:0;padding:20px}
+.post .top{font-size:14px}
+.post .hook{font-size:16px;color:var(--ink)}
+.post iframe{min-width:0!important;max-width:100%!important}
+.post,.cols>*{min-width:0;overflow:hidden}
+.none{border:2px dashed var(--line);border-radius:0;font-size:15px}
+.gate{border:0;border-radius:0;background:var(--lock);padding:48px 28px;text-align:left}
+.gate::before{content:"";display:block;width:64px;height:64px;margin:0 0 22px;background:#fff;-webkit-mask:var(--lockimg) center/contain no-repeat;mask:var(--lockimg) center/contain no-repeat}
+.gate .gt{font:800 24px/1.35 var(--sans)}
+.gate p{font-size:16px;opacity:1}
+.gate button{background:#fff;color:#8a0c2e;border:0;border-radius:0;font-size:16px;padding:14px 26px}
+.gate button:hover{background:var(--lamp);color:var(--night)}
+.story-h,.note h4{font-weight:700}
+.fold,.seg button{border-radius:0;border:0}
+.fold{background:var(--wall);color:var(--night)}
+.ktabs button{border-radius:0;border:0;background:var(--surface);font-size:13px;min-height:72px}
+.ktabs button:hover{background:var(--accent-soft)}
+.ktabs button[aria-selected="true"]{background:#fcfdff;color:#a8123a}
+.seg button[aria-selected="true"]{background:var(--lamp);color:var(--night)}
+.ktabs{margin-bottom:0}
+.rpanel{border:0;border-radius:0;padding:36px 40px 24px}
+.rpanel h4{font:700 clamp(24px,3vw,32px)/1.3 var(--sans);letter-spacing:-.02em}
+.rk{font-size:14px}
+.rpanel .pairs2 .pp,.rpanel .pairs2 .pp.rv{border-left:1px solid var(--line);border-top:3px solid #2f6fd0}
+.rpanel .pairs2 .pp.rv{border-top-color:var(--accent)}
+.tcr,.qw{border-left:0;padding-left:0}
+dialog.warn{border-radius:0;border:var(--w) solid var(--wall);text-align:left;padding:32px}
+dialog.warn::backdrop{background:rgba(6,11,34,.86);backdrop-filter:none}
+dialog.warn h3{font:800 23px/1.35 var(--sans)}
+.wi{margin:0!important;border-radius:0;max-width:none;text-align:center;text-indent:0;padding:0}
+.wb{justify-content:flex-start}
+.wb button{border-radius:0;min-height:46px}
+.wi,.wb .go,.qz h5 span,.oc li.on b{color:var(--on-accent)!important}
+
+/* ── 순위·월간지 — 두 탭의 CSS 가 뒤에 붙으므로 body 를 앞에 둬 이긴다 ── */
+main>.wrap>.zwrap,main>.wrap>.rweeks{margin-top:56px}
+body .zwrap{max-width:none}
+body .zcard{border:0;border-radius:0;background:var(--surface);grid-template-columns:300px 1fr;gap:44px;padding:0;align-items:center}
+body .zcard:hover{background:var(--lamp);color:var(--night)}
+body .zcard:hover p,.zcard:hover .zlink{color:var(--night)}
+body .zcard img{border-radius:0;box-shadow:none}
+body .zcard>div{padding:28px 32px 28px 0}
+body .zcard h2{font:400 clamp(30px,4.4vw,54px)/1.1 var(--disp);letter-spacing:0;margin-bottom:12px}
+body .zcard p{font-size:17px;color:var(--ink-2);max-width:40em}
+body .zcard .zlink{font-size:17px;color:var(--lamp)}
+body .zlist li+li .zcard{grid-template-columns:150px 1fr;gap:28px}
+body .zlist li+li .zcard h2{font-size:28px}
+body .zbtn{border-radius:0;background:var(--lamp);color:var(--night)}
+body .zpages{max-width:760px;margin:0 auto}
+body .zpages img{border-radius:0;box-shadow:none}
+body .zhint{font-size:16px}
+
+footer{background:var(--night);border-top:var(--w) solid var(--wall);font-size:15px;padding:52px 0 64px}
+.foot h2{font:800 17px var(--sans)}
+.foot a:hover{color:var(--lamp)}
+
+@media (max-width:1000px){
+  .hall,.lib{grid-column:1/-1}
+  .vault{grid-column:1/7;grid-row:auto}.rankroom{grid-column:7/13;grid-row:auto}
+  .zineroom{grid-column:1/7;grid-row:auto}.caseroom{grid-column:7/13;grid-row:auto}
+  .botroom{grid-column:1/-1;grid-row:auto}
+}
+@media (max-width:720px){
+  :root{--w:7px}
+  .topbar .wrap{height:auto;flex-wrap:wrap;padding-top:10px;gap:4px 10px}
+  .brand{flex:1}
+  .navr{display:contents}
+  .sec{order:3;width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0 -6px}
+  .sec a{justify-content:center;padding:6px 2px;font-size:15px}
+  .hero{padding:0 0 32px}
+  .plan{padding:0}
+  .plan-in{padding:var(--w) 0}
+  .hall{padding:30px 18px 26px}
+  .hero h1{font-size:clamp(36px,11vw,50px)}
+  .hero .sub{font-size:16px}
+  .followrow span{display:none}
+  .room:not(.hall){padding:18px 16px 18px}
+  .room h2{font-size:22px}
+  .room p{font-size:14px}
+  .lib{min-height:300px}.room.lib{padding-bottom:0}
+  .post{padding:14px 10px}
+  .lib .stack{height:200px;margin:auto -16px 0;padding:20px 16px 0;gap:4px}
+  .vault,.rankroom,.zineroom,.caseroom{min-height:236px}
+  .vault .key{width:64px;height:64px}
+  .three{display:block}
+  #shelf,.zpages li{scroll-margin-top:120px}
+  .room .shot{flex-direction:column;align-items:flex-start;gap:8px;padding-top:12px}
+  .room .shot img{width:84px}
+  .room .shot span{font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .door{width:40px;height:40px}.door.r::before,    .newsec,.deepsec{padding:52px 0 0}
+  .bar{margin:60px 0 14px}
+  .rgroup,.rgroup.plus{margin:0 -16px calc(var(--w)*-1);border-left:0;border-right:0;padding:30px 16px 38px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:26px 14px}
+  .deep-grid{grid-template-columns:none}
+  .book h3{font-size:14px;margin-top:10px}.meta{font-size:13px}.meta.cnt{display:none}
+  .lib .stack img:first-child,.lib .stack:hover img:hover{flex-grow:4.2}
+  .bookhead{margin:0 -16px 40px;border-left:0;border-right:0;padding:24px 16px;grid-template-columns:116px 1fr;gap:18px}
+  .bookhead h2{font-size:clamp(26px,8vw,36px)}
+  .bookhead .stars.big{font-size:18px}.bookhead .meta{font-size:15px}
+  .excerpt{margin:0 -16px;padding:30px 18px}
+  .kakaobox{margin:0 -16px 44px;padding:18px 16px}
+  .rpanel{margin:0 -16px;padding:26px 18px 18px}
+  body .zcard,body .zlist li+li .zcard{grid-template-columns:112px 1fr;gap:16px;align-items:start}
+  body .zcard>div{padding:14px 12px 14px 0}
+  body .zcard h2,body .zlist li+li .zcard h2{font-size:22px}
+  body .zcard p{font-size:14px}
+}
+
+/* 순위 탭 — ranking_page.py 의 CSS 가 뒤에 붙으므로 body 를 앞에 둬 이긴다 */
+body .rweeks{gap:4px 22px;border-bottom:0;margin:44px 0 36px}
+body .rweeks a{font-size:15px;min-height:40px;border-bottom-width:4px}
+body .rweeks a[aria-current]{border-bottom-color:var(--lamp)}
+body .rtop{background:var(--lamp);color:var(--night);grid-template-columns:260px 1fr;gap:52px;padding:44px;border:var(--w) solid var(--wall);margin-bottom:64px}
+body .rtop-cover img{border-radius:0;box-shadow:none}
+body .rk-eyebrow{font:700 17px/1.2 var(--sans);letter-spacing:0;color:var(--night)}
+body .rtop h2{font:400 clamp(34px,5.6vw,76px)/1.06 var(--disp);letter-spacing:0}
+body .rtop .au,body .rn dt{color:#3d2206;font-size:15px}
+body .crown{font:700 20px/1.3 var(--sans);color:var(--night)}
+body .rnotes{border-top:2px solid var(--night)}
+body .rn dd{color:var(--night)}
+body .rtop .buy{background:var(--night);color:var(--lamp);border:0}
+body .rtop .buy:hover{background:#fff;color:var(--night)}
+body .buy{border-radius:0;font-size:13px;padding:8px 11px}
+body .rhead h2{font:400 clamp(28px,3.6vw,44px)/1.1 var(--disp);letter-spacing:0}
+body .rhead p{font-size:15px}
+body .rlist{border-top:var(--w) solid var(--wall)}
+body .rrow{grid-template-columns:64px 60px minmax(0,1fr) 112px 110px;gap:20px;padding:16px 0}
+body .rrow .no{font:400 38px/1 var(--disp);letter-spacing:0;text-align:left}
+body .rc img,body .rc .ph{width:60px;border-radius:0;box-shadow:none}
+body .rt a:not(.buy){font-size:18px;font-weight:700}
+body .rt .au{font-size:14px}
+body .chg{border-radius:0;font-size:13px}
+html body .chg.up{color:#080f2b;background:#9fd8ff}html body .chg.down{color:#fff;background:#7a2140}html body .chg.new{color:#080f2b;background:var(--lamp)}html body .chg.re{color:#080f2b;background:var(--wall)}html body .chg.same{color:var(--ink-2);background:var(--surface-2)}
+@media (max-width:720px){
+  body .rtop{margin:0 -16px 44px;border-left:0;border-right:0;padding:26px 16px;grid-template-columns:116px 1fr;gap:18px}
+  body .rrow{grid-template-columns:36px 48px minmax(0,1fr) auto;gap:12px}
+  body .rrow .no{font-size:26px}
+  body .rc img,body .rc .ph{width:48px}
+  body .rt a:not(.buy){font-size:16px}
+}
+:root{--lockimg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6'%3E%3Cpath d='M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v3'/%3E%3C/svg%3E")}
 </style>
 </head>
 <body>
@@ -630,14 +952,22 @@ a{text-underline-offset:.22em;text-decoration-thickness:1px}
   <nav class="navr"><div class="sec" role="navigation" aria-label="책장 구분"><a href="/" data-sec="fiction">소설</a><a href="/nonfiction/" data-sec="nonfiction">비소설</a><a href="/ranking/" data-sec="ranking"><span class="lg">알라딘 </span>순위</a><a href="/zine/" data-sec="zine">월간지</a></div>
   <a class="navlink" href="https://www.instagram.com/kkariboy42/" target="_blank" rel="noopener" aria-label="인스타그램 @kkariboy42">Instagram <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></nav>
 </div></header>
-<section class="hero" id="hero"><div class="wrap">
+<section class="hero" id="hero"><div class="wrap plan"><div class="plan-in"><div class="room hall">
   <h1 id="h-title"><span class="nw">고를 때는 별점,</span> <span class="nw">다 읽고 나면</span> <span class="nw">결말 해설</span></h1>
   <p class="sub" id="h-sub">인스타그램 @kkariboy42에 올린 <span class="nw">추리·미스터리·호러</span> 서평을 책별로 모았습니다. <span class="nw">결말 해설은</span> 접어 두었으니 안심하셔도 됩니다.</p>
-  <div class="followrow" id="followrow"><a class="followbtn" href="https://www.instagram.com/kkariboy42/" target="_blank" rel="noopener">@kkariboy42 팔로우 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><span>새 서평과 단편 영화는 인스타그램에 먼저 올립니다</span><a class="kakaobtn" href="https://pf.kakao.com/_pBhxeX/chat" target="_blank" rel="noopener">카톡으로 책 추천받기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
   <div class="searchbox"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input class="search" id="q" type="search" placeholder="책 제목이나 작가로 찾기" aria-label="책 찾기"></div>
-  <div class="stats" id="stats"></div>
-</div></section>
+  <div class="followrow" id="followrow"><a class="followbtn" href="https://www.instagram.com/kkariboy42/" target="_blank" rel="noopener">@kkariboy42 팔로우 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><span>새 서평과 단편 영화는 인스타그램에 먼저 올립니다</span></div>
+  <span class="door r" style="--at:56%" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M58 0H0A58 58 0 0 0 58 58"/></svg></span></div>
+<section class="proof" id="rooms" aria-label="저택 안내">
+  <a class="room lib" style="--i:1" href="#shelf" data-new="shelf"><h2>서재</h2><p>추리·미스터리·호러 <span id="lib-n"></span>권, 별점순으로 꽂았습니다</p><span class="stack" id="lib-stack"></span></a>
+  <a class="room vault" style="--i:5" href="/?mark=스포+콘텐츠+있음#shelf"><h2>잠긴 방</h2><p><span id="vault-n"></span><br>다 읽은 분만 들어오십시오</p><svg class="key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v3"/></svg><span class="door r" style="--at:44%" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M58 0H0A58 58 0 0 0 58 58"/></svg></span></a>
+  <a class="room rankroom" style="--i:4" href="/ranking/" data-new="2026-12-23"><h2>순위실</h2><p>2026년 12월 3주<br>알라딘 일본 미스터리</p><span class="shot"><img src="/ranking/covers/398021172.jpg" alt=""><span>1위<br>투명한 나선</span></span><span class="door r" style="--at:30%" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M58 0H0A58 58 0 0 0 58 58"/></svg></span></a>
+  <a class="room zineroom" style="--i:3" href="/zine/1/" data-new="2026-12-25"><h2>편집실</h2><p>월간 책호스터<br>2026년 12월 창간호</p><span class="shot"><img src="/zine/1/cover.webp" alt=""><span>13쪽<br>전부 무료</span></span><span class="door r" style="--at:16%" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M58 0H0A58 58 0 0 0 58 58"/></svg></span></a>
+  <a class="room caseroom" style="--i:2" href="/zine/1/#p12"><h2>사건실</h2><p>크리스마스 이브, 책방에서 사인본이 사라졌습니다. 진술 셋, 거짓 셋. 가져간 사람은 누구일까요?</p><svg class="three" viewBox="0 0 132 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="20" cy="20" r="9"/><path d="M3 20a17 17 0 0 1 34 0"/><circle cx="66" cy="20" r="9"/><path d="M49 20a17 17 0 0 1 34 0"/><circle cx="112" cy="20" r="9"/><path d="M95 20a17 17 0 0 1 34 0"/></svg></a>
+  <a class="room botroom followrow" style="--i:3" href="https://pf.kakao.com/_pBhxeX/chat" target="_blank" rel="noopener"><h2>안내인</h2><p>읽고 싶은 분위기를 카톡으로 말하면 책을 골라 드립니다</p></a>
+</section>
+</div></div></section>
 <main><div class="wrap" id="app"><!--home-static--><nav aria-label="책 목록"><h2>원고분석한 책</h2><ul><li><a href="/book/이상한-지도/">이상한 지도</a> — 우케쓰</li><li><a href="/book/인수세공/">인수세공</a> — 고바야시 야스미</li><li><a href="/book/미미소기/">미미소기</a> — 미쓰다 신조</li><li><a href="/book/한국사-이상현상-연구원/">한국사 이상현상 연구원</a> — 최인서</li><li><a href="/book/폐놀이공원의-살인/">폐놀이공원의 살인</a> — 샤센도 유키</li><li><a href="/book/천-년의-후더닛/">천 년의 후더닛</a> — 아사네 주지</li><li><a href="/book/투명한-나선/">투명한 나선</a> — 히가시노 게이고</li><li><a href="/book/입에-대한-앙케트/">입에 대한 앙케트</a> — 세스지</li><li><a href="/book/명탐정의-제물/">명탐정의 제물</a> — 시라이 도모유키</li><li><a href="/book/영겁관-초연속-살인-사건/">영겁관 초연속 살인 사건</a> — 미나미 아소부</li><li><a href="/book/살육에-이르는-병/">살육에 이르는 병</a> — 아비코 다케마루</li><li><a href="/book/미네르바의-보복/">미네르바의 보복</a> — 미키 아키코</li><li><a href="/book/파라오의-밀실/">파라오의 밀실</a> — 시라카와 나오후미</li><li><a href="/book/축복하는-요메쿠비/">축복하는 요메쿠비</a> — 미쓰다 신조</li><li><a href="/book/에이전트-워크플로우/">에이전트 워크플로우</a> — 로사장</li></ul><h2>별 5+</h2><ul><li><a href="/book/방주/">방주</a> — 유키 하루오</li><li><a href="/book/인버트/">인버트</a> — 아이자와 사코</li><li><a href="/book/13계단/">13계단</a> — 다카노 가즈아키</li><li><a href="/book/동트기-힘든-긴-밤/">동트기 힘든 긴 밤</a> — 쯔진천</li><li><a href="/book/신-게임/">신 게임</a> — 마야 유타카</li><li><a href="/book/명탐정의-제물/">명탐정의 제물</a> — 시라이 도모유키</li><li><a href="/book/백광/">백광</a> — 렌조 미키히코</li></ul><h2>별 5</h2><ul><li><a href="/book/미미소기/">미미소기</a> — 미쓰다 신조</li><li><a href="/book/한국사-이상현상-연구원/">한국사 이상현상 연구원</a> — 최인서</li><li><a href="/book/가연물/">가연물</a> — 요네자와 호노부</li><li><a href="/book/이별은-모차르트/">이별은 모차르트</a> — 나카야마 시치리</li><li><a href="/book/아침과-저녁의-범죄/">아침과 저녁의 범죄</a> — 후루타 덴</li><li><a href="/book/아리아드네의-목소리/">아리아드네의 목소리</a> — 이노우에 마기</li><li><a href="/book/붉은-손가락/">붉은 손가락</a> — 히가시노 게이고</li><li><a href="/book/닥터-데스의-유산/">닥터 데스의 유산</a> — 나카야마 시치리</li><li><a href="/book/변호-측-증인/">변호 측 증인</a> — 고이즈미 기미코</li><li><a href="/book/이상한-집-2/">이상한 집 2</a> — 우케쓰</li><li><a href="/book/시계-도둑과-악인들/">시계 도둑과 악인들</a> — 유키 하루오</li><li><a href="/book/부러진-용골/">부러진 용골</a> — 요네자와 호노부</li><li><a href="/book/흉가/">흉가</a> — 미쓰다 신조</li><li><a href="/book/긴키-지방의-어느-장소에-대하여/">긴키 지방의 어느 장소에 대하여</a> — 세스지</li><li><a href="/book/네버-라이/">네버 라이</a> — 프리다 맥파든</li><li><a href="/book/더-코워커/">더 코워커</a> — 프리다 맥파든</li><li><a href="/book/긴나미-상점가의-사건-노트/">긴나미 상점가의 사건 노트</a> — 이노우에 마기</li><li><a href="/book/공감각-아름다운-밤에/">공감각 아름다운 밤에</a> — 아마네 료</li><li><a href="/book/지뢰-글리코/">지뢰 글리코</a> — 아오사키 유고</li><li><a href="/book/사건은-끝났다/">사건은 끝났다</a> — 후루타 덴</li><li><a href="/book/재벌집-막내아들/">재벌집 막내아들</a> — 산경</li><li><a href="/book/라자로의-미궁/">라자로의 미궁</a> — 가미나가 마나부</li><li><a href="/book/소년-농성/">소년 농성</a> — 구시키 리우</li><li><a href="/book/화차/">화차</a> — 미야베 미유키</li><li><a href="/book/언덕-위의-빨간-지붕/">언덕 위의 빨간 지붕</a> — 마리 유키코</li><li><a href="/book/피안장의-유령/">피안장의 유령</a> — 아야사카 미츠키</li><li><a href="/book/용신-연못의-작은-시체/">용신 연못의 작은 시체</a> — 가지 다쓰오</li><li><a href="/book/나는-괴이-너는-괴물/">나는 괴이 너는 괴물</a> — 시라이 도모유키</li><li><a href="/book/차일드-호더/">차일드 호더</a> — 프리다 맥파든</li><li><a href="/book/책의-등뼈가-마지막에-남는다/">책의 등뼈가 마지막에 남는다</a> — 샤센도 유키</li><li><a href="/book/방과후/">방과후</a> — 히가시노 게이고</li><li><a href="/book/마녀는-되살아난다/">마녀는 되살아난다</a> — 나카야마 시치리</li><li><a href="/book/마녀재판의-변호인/">마녀재판의 변호인</a> — 기미노 아라타</li><li><a href="/book/금기의-아이/">금기의 아이</a> — 야마구치 미오</li><li><a href="/book/어려운-문제가-가득한-레스토랑/">어려운 문제가 가득한 레스토랑</a> — 유키 신이치로</li><li><a href="/book/살로메의-단두대/">살로메의 단두대</a> — 유키 하루오</li><li><a href="/book/속죄/">속죄</a> — 미나토 가나에</li><li><a href="/book/안녕-신/">안녕 신</a> — 마야 유타카</li><li><a href="/book/GOTH-리스트-컷-사건/">GOTH 리스트 컷 사건</a> — 오츠이치</li><li><a href="/book/밀실-황금시대의-살인/">밀실 황금시대의 살인</a> — 가모사키 단로</li><li><a href="/book/시체로-놀지-마-어른들아/">시체로 놀지 마 어른들아</a> — 구라치 준</li><li><a href="/book/인간-표본/">인간 표본</a> — 미나토 가나에</li><li><a href="/book/하우스메이드/">하우스메이드</a> — 프리다 맥파든</li><li><a href="/book/하우스메이드-2/">하우스메이드 2</a> — 프리다 맥파든</li><li><a href="/book/당신이-누군가를-죽였다/">당신이 누군가를 죽였다</a> — 히가시노 게이고</li><li><a href="/book/고비키초의-복수/">고비키초의 복수</a> — 나가이 사야코</li><li><a href="/book/세뇌살인/">세뇌살인</a> — 혼다 데쓰야</li><li><a href="/book/십계/">십계</a> — 유키 하루오</li><li><a href="/book/미로관의-살인/">미로관의 살인</a> — 아야츠지 유키토</li><li><a href="/book/폭탄/">폭탄</a> — 오승호</li><li><a href="/book/저택섬/">저택섬</a> — 히가시가와 도쿠야</li><li><a href="/book/I의-비극/">I의 비극</a> — 요네자와 호노부</li><li><a href="/book/속임수의-섬/">속임수의 섬</a> — 히가시가와 도쿠야</li><li><a href="/book/덧없는-양들의-축연/">덧없는 양들의 축연</a> — 요네자와 호노부</li><li><a href="/book/귀축의-집/">귀축의 집</a> — 미키 아키코</li><li><a href="/book/7인-1역/">7인 1역</a> — 렌조 미키히코</li><li><a href="/book/명탐정으로-있어줘/">명탐정으로 있어줘</a> — 고니시 마사테루</li><li><a href="/book/흉인저의-살인/">흉인저의 살인</a> — 이마무라 마사히로</li><li><a href="/book/폭포의-밤/">폭포의 밤</a> — 미치오 슈스케</li><li><a href="/book/레몬과-살인귀/">레몬과 살인귀</a> — 구와가키 아유</li><li><a href="/book/용의자-X의-헌신/">용의자 X의 헌신</a> — 히가시노 게이고</li><li><a href="/book/묵시록-살인사건/">묵시록 살인사건</a> — 니시무라 교타로</li><li><a href="/book/명탐정의-창자/">명탐정의 창자</a> — 시라이 도모유키</li><li><a href="/book/에이전트-워크플로우/">에이전트 워크플로우</a> — 로사장</li><li><a href="/book/킬러의-영업술/">킬러의 영업술</a> — 노미야 유</li></ul><h2>별 4</h2><ul><li><a href="/book/이상한-지도/">이상한 지도</a> — 우케쓰</li><li><a href="/book/인수세공/">인수세공</a> — 고바야시 야스미</li><li><a href="/book/폐놀이공원의-살인/">폐놀이공원의 살인</a> — 샤센도 유키</li><li><a href="/book/천-년의-후더닛/">천 년의 후더닛</a> — 아사네 주지</li><li><a href="/book/투명한-나선/">투명한 나선</a> — 히가시노 게이고</li><li><a href="/book/십각관의-살인/">십각관의 살인</a> — 아야츠지 유키토</li><li><a href="/book/위층의-아내/">위층의 아내</a> — 프리다 맥파든</li><li><a href="/book/아이는-무서운-꿈을-꾼다/">아이는 무서운 꿈을 꾼다</a> — 우사미 마코토</li><li><a href="/book/은달이-뜨는-밤-죽기로-했다/">은달이 뜨는 밤 죽기로 했다</a> — 조영주</li><li><a href="/book/죽음에-이르는-꽃/">죽음에 이르는 꽃</a> — 로카고엔</li><li><a href="/book/박스/">박스</a> — 카밀라 레크베리</li><li><a href="/book/둔색환시행/">둔색환시행</a> — 온다 리쿠</li><li><a href="/book/그리고-누군가-없어졌다/">그리고 누군가 없어졌다</a> — 나쓰키 시즈코</li><li><a href="/book/기암관의-살인/">기암관의 살인</a> — 다카노 유시</li><li><a href="/book/젠더-크라임/">젠더 크라임</a> — 덴도 아라타</li><li><a href="/book/수상탑의-살인/">수상탑의 살인</a> — 김영민</li><li><a href="/book/범선-군함의-살인/">범선 군함의 살인</a> — 오카모토 요시키</li><li><a href="/book/고독한-용의자/">고독한 용의자</a> — 찬호께이</li><li><a href="/book/핸디맨/">핸디맨</a> — 프리다 맥파든</li><li><a href="/book/죽은-자에게-입이-있다/">죽은 자에게 입이 있다</a> — 다카노 가즈아키</li><li><a href="/book/디스펠/">디스펠</a> — 이마무라 마사히로</li><li><a href="/book/패자의-고백/">패자의 고백</a> — 미키 아키코</li><li><a href="/book/바스커빌관의-살인/">바스커빌관의 살인</a> — 다카노 유시</li><li><a href="/book/우먼-인-캐빈-10/">우먼 인 캐빈 10</a> — 루스 웨어</li><li><a href="/book/여름비-이야기/">여름비 이야기</a> — 기시 유스케</li><li><a href="/book/나오미와-가나코/">나오미와 가나코</a> — 오쿠다 히데오</li><li><a href="/book/꿈-전달/">꿈 전달</a> — 우사미 마코토</li><li><a href="/book/재소자/">재소자</a> — 프리다 맥파든</li><li><a href="/book/아사토호/">아사토호</a> — 니이나 사토시</li><li><a href="/book/한-치-앞의-어둠/">한 치 앞의 어둠</a> — 사와무라 이치</li><li><a href="/book/대리모/">대리모</a> — 프리다 맥파든</li><li><a href="/book/잃어버린-얼굴/">잃어버린 얼굴</a> — 사쿠라다 도모야</li><li><a href="/book/백설공주에게-죽음을/">백설공주에게 죽음을</a> — 넬레 노이하우스</li><li><a href="/book/키리고에-저택-살인사건/">키리고에 저택 살인사건</a> — 아야츠지 유키토</li><li><a href="/book/모성/">모성</a> — 미나토 가나에</li><li><a href="/book/이리하여-아무도-없었다/">이리하여 아무도 없었다</a> — 아리스가와 아리스</li><li><a href="/book/건널목의-유령/">건널목의 유령</a> — 다카노 가즈아키</li><li><a href="/book/신의-숨겨진-얼굴/">신의 숨겨진 얼굴</a> — 후지사키 쇼</li><li><a href="/book/악의-사냥/">악의 사냥</a> — 크리스 카터</li><li><a href="/book/가시의-집/">가시의 집</a> — 나카야마 시치리</li><li><a href="/book/이상한-그림/">이상한 그림</a> — 우케쓰</li><li><a href="/book/누군가-이-마을에서/">누군가 이 마을에서</a> — 사노 히로미</li><li><a href="/book/푸른-수염의-방/">푸른 수염의 방</a> — 홍선주</li><li><a href="/book/눈에-갇힌-외딴-산장에서/">눈에 갇힌 외딴 산장에서</a> — 히가시노 게이고</li><li><a href="/book/너의-퀴즈/">너의 퀴즈</a> — 오가와 사토시</li><li><a href="/book/세상-끝의-살인/">세상 끝의 살인</a> — 아라키 아카네</li><li><a href="/book/인형관의-살인/">인형관의 살인</a> — 아야츠지 유키토</li><li><a href="/book/소녀-동지여-적을-쏴라/">소녀 동지여 적을 쏴라</a> — 아이사카 토미</li><li><a href="/book/젠슈의-발소리/">젠슈의 발소리</a> — 사와무라 이치</li><li><a href="/book/붉은-박물관/">붉은 박물관</a> — 오야마 세이이치로</li><li><a href="/book/살려-마땅한-사람들/">살려 마땅한 사람들</a> — 피터 스완슨</li><li><a href="/book/당신에게-보내는-도전장/">당신에게 보내는 도전장</a> — 아쓰카와 다쓰미</li><li><a href="/book/1961-도쿄-하우스/">1961 도쿄 하우스</a> — 마리 유키코</li><li><a href="/book/캐릭터/">캐릭터</a> — 나가사키 타카시</li><li><a href="/book/일곱-명의-술래잡기/">일곱 명의 술래잡기</a> — 미쓰다 신조</li><li><a href="/book/마트료시카의-밤/">마트료시카의 밤</a> — 아쓰카와 다쓰미</li><li><a href="/book/영겁관-초연속-살인-사건/">영겁관 초연속 살인 사건</a> — 미나미 아소부</li><li><a href="/book/미네르바의-보복/">미네르바의 보복</a> — 미키 아키코</li></ul><h2>별 3</h2><ul><li><a href="/book/파선/">파선</a> — 요시무라 아키라</li><li><a href="/book/최애의-살인/">최애의 살인</a> — 엔도 가타루</li><li><a href="/book/밤의-이정표/">밤의 이정표</a> — 아시자와 요</li><li><a href="/book/4일간의-가족/">4일간의 가족</a> — 가와세 나나오</li><li><a href="/book/잘자요-엄마/">잘자요 엄마</a> — 서미애</li><li><a href="/book/모든-비밀에는-이름이-있다/">모든 비밀에는 이름이 있다</a> — 서미애</li><li><a href="/book/밀실수집가/">밀실수집가</a> — 오야마 세이이치로</li><li><a href="/book/우리의-노래를-불러라/">우리의 노래를 불러라</a> — 오승호</li><li><a href="/book/독이-든-화형-법정/">독이 든 화형 법정</a> — 사카키바야시 메이</li><li><a href="/book/심연의-텔레패스/">심연의 텔레패스</a> — 가미조 가즈키</li><li><a href="/book/스와이프-엄금/">스와이프 엄금</a> — 치넨 미키토</li><li><a href="/book/하우스메이드-3/">하우스메이드 3</a> — 프리다 맥파든</li><li><a href="/book/법정유희/">법정유희</a> — 이가라시 리쓰토</li><li><a href="/book/더-케이지/">더 케이지</a> — 보니 키스틀러</li><li><a href="/book/마당이-있는-집/">마당이 있는 집</a> — 김진영</li><li><a href="/book/악어의-눈물/">악어의 눈물</a> — 시즈쿠이 슈스케</li><li><a href="/book/하쿠바-산장-살인사건/">하쿠바 산장 살인사건</a> — 히가시노 게이고</li><li><a href="/book/살인자는-천국에-있다/">살인자는 천국에 있다</a> — 고조 노리오</li><li><a href="/book/녹색의-나의-집/">녹색의 나의 집</a> — 오노 후유미</li><li><a href="/book/폭발물-처리반이-조우한-스핀/">폭발물 처리반이 조우한 스핀</a> — 사토 기와무</li></ul><h2>별 2</h2><ul><li><a href="/book/밤이-끝나는-곳/">밤이 끝나는 곳</a> — 온다 리쿠</li><li><a href="/book/일곱-번째는-내가-아니다/">일곱 번째는 내가 아니다</a> — 폴 클리브</li><li><a href="/book/더럽혀진-성지-순례에-대하여/">더럽혀진 성지 순례에 대하여</a> — 세스지</li><li><a href="/book/내가-아는-루민/">내가 아는 루민</a> — 오카베 에쓰</li><li><a href="/book/셜록-홈스의-개선/">셜록 홈스의 개선</a> — 모리미 도미히코</li><li><a href="/book/나도라키의-머리/">나도라키의 머리</a> — 사와무라 이치</li><li><a href="/book/늑대와-토끼의-게임/">늑대와 토끼의 게임</a> — 아비코 다케마루</li><li><a href="/book/파라오의-밀실/">파라오의 밀실</a> — 시라카와 나오후미</li></ul><h2>별 1</h2><ul><li><a href="/book/8번-출구/">8번 출구</a> — 가와무라 겐키</li></ul><h2>별점 없음</h2><ul><li><a href="/book/입에-대한-앙케트/">입에 대한 앙케트</a> — 세스지</li><li><a href="/book/엘리펀트-헤드/">엘리펀트 헤드</a> — 시라이 도모유키</li><li><a href="/book/705/">705</a> — 객실로 내놓습니다.</li><li><a href="/book/살육에-이르는-병/">살육에 이르는 병</a> — 아비코 다케마루</li><li><a href="/book/축복하는-요메쿠비/">축복하는 요메쿠비</a> — 미쓰다 신조</li></ul></nav><!--/home-static--></div></main>
 <footer><div class="wrap foot">
   <div><h2>책호스터이프로 책장</h2>
@@ -689,6 +1019,18 @@ const grade = b => b.rating == null ? null : (b.plus ? '5+' : Math.round(b.ratin
 let only = 'all', order = 'rating';
 // 스포 콘텐츠 = 사이트 전용 결말 해설(notes) + 스포 있는 게시물 — 책 페이지 「스포 있음」 칸의 수와 같다
 const nSpoil = b => ((D.notes && D.notes[b.title]) || []).length + b.posts.filter(p => p.spoiler).length;
+// 평면도 — 서재에는 별 5+ 책을 꽂고, 가장 최근에 바뀐 방에 불을 켠다
+{
+  const st = document.getElementById('lib-stack');
+  if (st) {
+    st.innerHTML = shelf.filter(b => b.plus && b.cover).map(b => `<img src="/${esc(b.cover)}" alt="${esc(b.title)}">`).join('');
+    document.getElementById('lib-n').textContent = shelf.length;
+    document.getElementById('vault-n').textContent = `책 ${shelf.filter(nSpoil).length}권의 결말·복선·트릭`;  // 눌러서 나오는 목록과 같은 셈
+    // 불은 하나만 — 가장 최근에 바뀐 방
+    const day = r => r.dataset.new === 'shelf' ? shelf.reduce((m, b) => (b.last || '') > m ? b.last : m, '') : r.dataset.new;
+    [...document.querySelectorAll('.room[data-new]')].sort((a, b) => day(b) < day(a) ? -1 : day(b) > day(a) ? 1 : 0)[0]?.classList.add('lit');
+  }
+}
 function cardHtml(b) {
   return `<a class="book" href="/book/${encodeURIComponent(b.slug)}/">
       <div class="cover">${coverHtml(b)}</div>
@@ -787,7 +1129,7 @@ function home() {
   const base = shelf.filter(b => (only === 'all' || b.deep) && (!k || norm(b.title + (b.author||'')).includes(k)));
   const list = base.filter(fPass);
   const tab = (group, v, label, n) => `<button role="tab" aria-selected="${(group==='only'?only:order)===v}" data-g="${group}" data-v="${v}">${label}${n!=null?` <span>${n}</span>`:''}</button>`;
-  const tabs = `<div class="bar"><div class="tabs" role="tablist">${tab('only','all','전체',shelf.length)}${nDeep ? tab('only','deep','원고분석한 책',nDeep) : ''}</div>
+  const tabs = `<div class="bar" id="shelf"><div class="tabs" role="tablist">${tab('only','all','전체',shelf.length)}${nDeep ? tab('only','deep','원고분석한 책',nDeep) : ''}</div>
     <div class="tabs sort" role="tablist" aria-label="정렬">${tab('order','rating','별점순')}${tab('order','recent','최근순')}</div></div>`;
   let body;
   if (!list.length) body = `<p class="empty">${fN() ? '고른 조건에 맞는 책이 없습니다. 조건을 하나 빼 보십시오.' : `「${esc(q.value)}」에 맞는 책이 없습니다.`}</p>`;
@@ -1105,7 +1447,7 @@ function route() {
     return;
   }
   document.getElementById('hero').hidden = !!window.BOOK;
-  if (window.BOOK) book(window.BOOK); else home();
+  if (window.BOOK) book(window.BOOK); else { home(); if (location.hash === '#shelf') document.getElementById('shelf')?.scrollIntoView(); }
 }
 if (q && SECTION !== 'ranking' && SECTION !== 'zine') q.addEventListener('input', () => home());
 // ?q=히가시노 처럼 주소로 검색어를 넘기면 바로 찾아 준다(공유용 링크)
@@ -1197,9 +1539,6 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       animate(rl.querySelectorAll('.spark circle'), {opacity: [0, 1], duration: 300, delay: stagger(40, {start: 750})});
       animate(rl.querySelectorAll('.chg'), {opacity: [0, 1], translateX: [8, 0], duration: 450, delay: stagger(40, {start: 250}), ease: 'outQuad'});
     }, .05);
-    // 원고분석한 책: 첫 화면에 처음 보일 때 한 번, 카드가 차례로 올라온다
-    const dg = document.querySelector('.deep-grid');
-    once(dg, () => animate(dg.querySelectorAll('.book'), {opacity: [0, 1], translateY: [18, 0], duration: 650, delay: stagger(70), ease: 'outCubic'}), .15);
   } catch (e) { /* 움직임 없이도 화면은 같다 */ }
 }
 </script>

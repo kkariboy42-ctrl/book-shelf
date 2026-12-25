@@ -3,7 +3,8 @@
 
 재료는 저장소 안 `zine/<호>/` 폴더 하나 — 다음 호는 폴더만 더하면 된다.
     zine/<호>/issue.json   {"no":0, "title":"창간 준비호", "issue":"2026-11", "issue_label":"2026년 11월",
-                            "date":"2026-11-25", "pdf":"월간책호스터_0호.pdf", "lede":"한 줄 소개", "next":"다음 호 안내 한 줄"}
+                            "date":"2026-11-25", "pdf":"월간책호스터_0호.pdf", "lede":"한 줄 소개", "next":"다음 호 안내 한 줄",
+                            "puzzle":{"page":12, "teaser":"첫 화면 사건실에 걸 한두 문장(정답 금지)"}}
     zine/<호>/<pdf>        쪽마다 4:5 로 짠 PDF
 PDF 를 쪽마다 WebP(폭 1080)로 구워 site/zine/<호>/p01.webp … 로 두고, PDF 는 받기용으로 복사한다.
 이미 구운 쪽은 PDF 가 바뀌지 않으면 다시 굽지 않는다(pypdfium2 는 굽을 때만 필요).
@@ -132,7 +133,7 @@ def build(template, site_dir, books, page_fn):
         base = f"/zine/{no}/"
         dl_name = m["pdf"]
         imgs = "".join(
-            f'<li><img src="{base}p{i:02d}.webp" width="{WIDTH}" height="1350" alt="{e(label)} {i}쪽"'
+            f'<li id="p{i}"><img src="{base}p{i:02d}.webp" width="{WIDTH}" height="1350" alt="{e(label)} {i}쪽"'
             f'{LAZY if i > 1 else ""} decoding="async"></li>' for i in range(1, n + 1))
         body = (f'<div class="zwrap"><a class="back" href="/zine/">월간지 목록</a>'
                 f'<div class="zbar"><a class="zbtn" href="{base}{pdf_name}" download="{e(dl_name)}">{ICO_DL}PDF 받기</a>'
