@@ -16,7 +16,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4603053849596220" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
 <style>
 :root{
@@ -609,7 +609,7 @@ a{text-underline-offset:.22em;text-decoration-thickness:1px}
    본격 미스터리 책 앞에 실리는 저택 평면도를 사이트의 뼈대로 쓴다.
    · 벽 = 밝고 굵은 선, 방 = 남색, 불 켜진 방 = 주황(가장 최근에 바뀐 방 하나), 잠긴 방 = 진홍(결말)
    · 진홍은 스포 표시에만, 주황은 「불이 켜짐」에만 쓴다
-   · 큰 글자는 벽처럼 두꺼운 Gasoek One(40px 이상에만), 그 밖은 Pretendard
+   · 큰 글자는 소설 표지 같은 Hahmlet 800(26px 이상에만), 그 밖은 Pretendard
 */
 :root{
   color-scheme:dark;
@@ -618,7 +618,7 @@ a{text-underline-offset:.22em;text-decoration-thickness:1px}
   --accent:#ff8f1f; --on-accent:#080f2b; --accent-soft:#283c7c; --gold:#ff8f1f; --spoil:#a8123a; --spoil-ink:#fff; --ok:#9fd8ff;
   --band:#080f2b; --band-ink:#f3f5fc; --band-muted:#a5b1d6;
   --shadow:none; --shadow-lg:0 14px 30px -14px rgba(3,7,24,.8);
-  --serif:Pretendard,system-ui,sans-serif; --disp:'Gasoek One',Pretendard,system-ui,sans-serif; --w:10px;
+  --serif:Pretendard,system-ui,sans-serif; --disp:Hahmlet,Pretendard,system-ui,sans-serif; --w:10px;
 }
 body{background:var(--bg)}
 ::selection{background:var(--lamp);color:var(--night)}
@@ -652,7 +652,7 @@ html{scrollbar-color:var(--wall) var(--night);accent-color:var(--lamp)}
 .room h2{font:800 clamp(24px,2.1vw,30px)/1.15 var(--sans);letter-spacing:-.03em;margin:0 0 8px}
 .room p{margin:0;font-size:15px;line-height:1.55;color:var(--ink-2)}
 .hall{grid-column:1/8;padding:44px 44px 40px;justify-content:center}
-.hero h1{font:400 clamp(40px,5.1vw,70px)/1.1 var(--disp);letter-spacing:-.01em;max-width:none;margin:0 0 20px;color:var(--ink)}
+.hero h1{font:800 clamp(40px,5.1vw,70px)/1.1 var(--disp);letter-spacing:-.04em;max-width:none;margin:0 0 20px;color:var(--ink)}
 .hero .sub{color:var(--ink-2);font-size:17px;max-width:44ch;margin:0 0 24px}
 .hero .searchbox{max-width:none}
 .hero .search{background:var(--ink);color:var(--night);border:0;border-radius:0;padding:17px 18px 17px 48px;font-size:17px;box-shadow:none}
@@ -693,7 +693,7 @@ body:has(.search:not(:placeholder-shown)) .bar{margin-top:32px}
 .botroom.followrow{align-items:flex-start;flex-wrap:nowrap}
 /* 투표실 */
 .voteroom{grid-column:1/-1;flex-direction:row;align-items:center;gap:8px 36px;padding:22px 26px}
-.room.voteroom h2{font:400 clamp(26px,3vw,42px)/1.1 var(--disp);letter-spacing:0;margin:0}
+.room.voteroom h2{font:800 clamp(26px,3vw,42px)/1.1 var(--disp);letter-spacing:-.04em;margin:0}
 .voteroom p{flex:1}
 .wins{display:flex;gap:8px}
 .wins i{width:44px;height:60px;background:var(--night);position:relative}
@@ -733,7 +733,7 @@ body:has(.search:not(:placeholder-shown)) .bar{margin-top:32px}
 main{padding:0 0 96px}
 .newsec,.deepsec{background:none;border:0;margin:0;padding:72px 0 0}
 .new-h,.deep-h{margin:0 0 26px;gap:8px 18px}
-.new-h h2,.deep-h h2{font:400 clamp(28px,3.6vw,44px)/1.1 var(--disp);letter-spacing:0}
+.new-h h2,.deep-h h2{font:800 clamp(28px,3.6vw,44px)/1.1 var(--disp);letter-spacing:-.04em}
 .new-h span,.deep-h span{font-size:15px}
 .new-list{grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:0 36px}
 .npost{border:0;border-top:2px solid var(--wall);border-radius:0;background:none;padding:18px 0 24px;grid-template-columns:78px 1fr;gap:18px}
@@ -782,7 +782,7 @@ main{padding:0 0 96px}
 .rgroup:nth-of-type(even)::before{left:auto;right:96px}
 .rgroup:last-of-type::before{display:none}
 .rh{font:700 18px/1.3 var(--sans);letter-spacing:0;gap:6px 18px;margin-bottom:34px;align-items:center}
-.rh .num{font:400 clamp(72px,9vw,124px)/.8 var(--disp);letter-spacing:0}
+.rh .num{font:800 clamp(72px,9vw,124px)/.8 var(--disp);letter-spacing:-.04em}
 .rh .st{font-size:18px}
 .rh .n,.rh .sub{font-size:15px;color:var(--muted)}
 .rgroup.plus{background:var(--lamp);color:var(--night);margin:0 0 calc(var(--w)*-1);padding:44px 40px 52px}
@@ -798,7 +798,7 @@ main{padding:0 0 96px}
 .back{color:var(--ink-2);font-size:15px;margin:28px 0 20px;min-height:44px}
 .back:hover{color:var(--lamp)}
 .bookhead{position:relative;background:var(--night);border:var(--w) solid var(--wall);margin:0 0 56px;padding:44px;grid-template-columns:260px 1fr;gap:48px;align-items:center}
-.bookhead h2{font:400 clamp(36px,5.4vw,72px)/1.08 var(--disp);letter-spacing:0;text-wrap:balance}
+.bookhead h2{font:800 clamp(36px,5.4vw,72px)/1.08 var(--disp);letter-spacing:-.04em;text-wrap:balance}
 .bookhead .stars.big{font-size:26px;margin:14px 0 12px}
 .bookhead .meta{font-size:17px;color:var(--ink-2)}
 .bookhead .links a{border-radius:0;background:var(--lamp);color:var(--night);font-size:15px;padding:13px 18px}
@@ -861,7 +861,7 @@ body .zcard:hover{background:var(--lamp);color:var(--night)}
 body .zcard:hover p,.zcard:hover .zlink{color:var(--night)}
 body .zcard img{border-radius:0;box-shadow:none}
 body .zcard>div{padding:28px 32px 28px 0}
-body .zcard h2{font:400 clamp(30px,4.4vw,54px)/1.1 var(--disp);letter-spacing:0;margin-bottom:12px}
+body .zcard h2{font:800 clamp(30px,4.4vw,54px)/1.1 var(--disp);letter-spacing:-.04em;margin-bottom:12px}
 body .zcard p{font-size:17px;color:var(--ink-2);max-width:40em}
 body .zcard .zlink{font-size:17px;color:var(--lamp)}
 body .zlist li+li .zcard{grid-template-columns:150px 1fr;gap:28px}
@@ -934,7 +934,7 @@ body .rweeks a[aria-current]{border-bottom-color:var(--lamp)}
 body .rtop{background:var(--lamp);color:var(--night);grid-template-columns:260px 1fr;gap:52px;padding:44px;border:var(--w) solid var(--wall);margin-bottom:64px}
 body .rtop-cover img{border-radius:0;box-shadow:none}
 body .rk-eyebrow{font:700 17px/1.2 var(--sans);letter-spacing:0;color:var(--night)}
-body .rtop h2{font:400 clamp(34px,5.6vw,76px)/1.06 var(--disp);letter-spacing:0}
+body .rtop h2{font:800 clamp(34px,5.6vw,76px)/1.06 var(--disp);letter-spacing:-.04em}
 body .rtop .au,body .rn dt{color:#3d2206;font-size:15px}
 body .crown{font:700 20px/1.3 var(--sans);color:var(--night)}
 body .rnotes{border-top:2px solid var(--night)}
@@ -942,11 +942,11 @@ body .rn dd{color:var(--night)}
 body .rtop .buy{background:var(--night);color:var(--lamp);border:0}
 body .rtop .buy:hover{background:#fff;color:var(--night)}
 body .buy{border-radius:0;font-size:13px;padding:8px 11px}
-body .rhead h2{font:400 clamp(28px,3.6vw,44px)/1.1 var(--disp);letter-spacing:0}
+body .rhead h2{font:800 clamp(28px,3.6vw,44px)/1.1 var(--disp);letter-spacing:-.04em}
 body .rhead p{font-size:15px}
 body .rlist{border-top:var(--w) solid var(--wall)}
 body .rrow{grid-template-columns:64px 60px minmax(0,1fr) 112px 110px;gap:20px;padding:16px 0}
-body .rrow .no{font:400 38px/1 var(--disp);letter-spacing:0;text-align:left}
+body .rrow .no{font:800 38px/1 var(--disp);letter-spacing:-.04em;text-align:left}
 body .rc img,body .rc .ph{width:60px;border-radius:0;box-shadow:none}
 body .rt a:not(.buy){font-size:18px;font-weight:700}
 body .rt .au{font-size:14px}

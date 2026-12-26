@@ -24,10 +24,10 @@ CSS = """
 .win.on::before,.win.on::after{display:none}
 .win img{width:100%;height:auto;max-height:calc(100% - 70px);object-fit:contain;display:block;margin:auto 0 0;padding:14px 14px 0;box-sizing:border-box}
 .win span{padding:12px 14px 14px;display:block;min-height:70px;box-sizing:border-box;margin:0 0 auto}
-.win .wr{flex:1;display:flex;align-items:center;font:400 26px/1.25 var(--disp);padding:14px;overflow-wrap:anywhere}
+.win .wr{flex:1;display:flex;align-items:center;font:800 26px/1.25 var(--disp);letter-spacing:-.03em;padding:14px;overflow-wrap:anywhere}
 @media (prefers-reduced-motion:no-preference){.win.on img,.win.on .wr{animation:on .55s ease-out}@keyframes on{0%{opacity:0;filter:brightness(2.2)}100%{opacity:1;filter:none}}}
 .vtools{display:flex;gap:14px 28px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin:56px 0 26px;border-bottom:var(--w) solid var(--wall);padding-bottom:22px}
-.vtools h2{font:400 clamp(30px,3.4vw,46px)/1.1 var(--disp);margin:0 0 8px}
+.vtools h2{font:800 clamp(30px,3.4vw,46px)/1.1 var(--disp);letter-spacing:-.03em;margin:0 0 8px}
 .vtools p{margin:0;color:var(--muted);font-size:15px}
 .vtools input{font:500 16px var(--sans);width:min(340px,100%);box-sizing:border-box;padding:14px 16px;border:0;border-radius:0;background:var(--ink);color:var(--night);color-scheme:light}
 .vtools input::placeholder{color:#525d80}
@@ -58,7 +58,7 @@ CSS = """
 body.voted .vbar,body.voted .vote-only{display:none}
 body.voted .done{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center;margin:56px 0 90px}
 .done img{width:100%;aspect-ratio:9/16;display:block;background:var(--night)}
-.done h2{font:400 clamp(32px,4vw,54px)/1.15 var(--disp);margin:0 0 16px}.done p{font-size:17px;line-height:1.7;color:var(--ink-2);margin:0 0 14px;max-width:46ch}
+.done h2{font:800 clamp(32px,4vw,54px)/1.15 var(--disp);letter-spacing:-.03em;margin:0 0 16px}.done p{font-size:17px;line-height:1.7;color:var(--ink-2);margin:0 0 14px;max-width:46ch}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.go.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--wall)}
 @media (max-width:720px){
  .vhall{padding:28px 18px 24px;grid-column:1/-1}.hero .vhall h1{font-size:clamp(44px,14vw,60px)}
@@ -108,14 +108,14 @@ $('.write form').onsubmit=e=>{e.preventDefault();const t=$('#wt').value.replace(
 const load=u=>new Promise(r=>{const m=new Image();m.onload=()=>r(m);m.onerror=()=>r(null);m.src=u;});
 let blob=null;
 async function ticket(){const c=document.createElement('canvas');c.width=1080;c.height=1920;const x=c.getContext('2d');
-  try{await Promise.all([document.fonts.load("80px 'Gasoek One'",'2026 올해의 미스터리'),document.fonts.load("700 40px Pretendard",'가'),document.fonts.load("800 40px Pretendard",'가')]);}catch(e){}
-  x.fillStyle='#080f2b';x.fillRect(0,0,1080,1920);x.fillStyle='#f3f5fc';x.font="400 118px 'Gasoek One'";x.fillText('2026',80,250);x.fillText('올해의 미스터리',80,385);
+  try{await Promise.all([document.fonts.load('800 80px Hahmlet','2026 올해의 미스터리'+picks.map(p=>p.t).join('')),document.fonts.load("700 40px Pretendard",'가'),document.fonts.load("800 40px Pretendard",'가')]);}catch(e){}
+  x.fillStyle='#080f2b';x.fillRect(0,0,1080,1920);x.fillStyle='#f3f5fc';x.font='800 118px Hahmlet';x.fillText('2026',80,250);x.fillText('올해의 미스터리',80,385);
   x.fillStyle='#ff8f1f';x.font='700 44px Pretendard';x.fillText(['','한','두','세'][picks.length]+' 권의 창에 불을 켰습니다',84,480);
   const g=14,w=(920-g*4)/3,h=560,y=600;x.fillStyle='#dde4f6';x.fillRect(80,y,920,h+g*2);
   for(let i=0;i<3;i++){const X=80+g+i*(w+g),p=picks[i];x.fillStyle=p?'#ff8f1f':'#13214f';x.fillRect(X,y+g,w,h);
     const m=p&&p.id&&await load(src(p));
     if(m){const s=Math.min((w-28)/m.width,(h-28)/m.height);x.drawImage(m,X+(w-m.width*s)/2,y+g+(h-m.height*s)/2,m.width*s,m.height*s);}
-    else if(p){x.fillStyle='#080f2b';x.font="400 44px 'Gasoek One'";const ls=[''];for(const ch of p.t){if(x.measureText(ls[ls.length-1]+ch).width>w-44)ls.push('');ls[ls.length-1]+=ch;}ls.forEach((l,k)=>x.fillText(l.trim(),X+22,y+g+h/2+(k-(ls.length-1)/2)*58));}
+    else if(p){x.fillStyle='#080f2b';x.font='800 44px Hahmlet';const ls=[''];for(const q of p.t.split(' ')){const l=ls[ls.length-1];if(l){if(x.measureText(l+' '+q).width>w-44)ls.push('');else ls[ls.length-1]+=' ';}for(const ch of q){if(x.measureText(ls[ls.length-1]+ch).width>w-44)ls.push('');ls[ls.length-1]+=ch;}}ls.forEach((l,k)=>x.fillText(l.trim(),X+22,y+g+h/2+(k-(ls.length-1)/2)*58));}
     else{x.fillStyle='#26356f';x.fillRect(X+w/2-3,y+g,6,h);x.fillRect(X,y+g+h*.46,w,6);}}
   x.fillStyle='#f3f5fc';x.font='800 50px Pretendard';picks.forEach((p,i)=>{let t=p.t;if(x.measureText(t).width>900){while(x.measureText(t+'…').width>900)t=t.slice(0,-1);t+='…';}x.fillText(t,84,1310+i*84);});
   x.fillStyle='#a5b1d6';x.font='600 38px Pretendard';x.fillText('bookhoster.co.kr   @kkariboy42',84,1700);
