@@ -1,6 +1,42 @@
 window.SHELF = {
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "posts": [
+  {
+   "code": "DhmpAZNu4cj",
+   "date": "2026-12-28",
+   "book": "미네르바의 보복",
+   "video": true,
+   "kind": "복선",
+   "spoiler": false,
+   "hook": "올해 마지막 날입니다."
+  },
+  {
+   "code": "Dhh3cnZOLoM",
+   "date": "2026-12-28",
+   "book": "미네르바의 보복",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "금요일 밤, 긴자 고층 빌딩의 이탈리아 레스토랑입니다."
+  },
+  {
+   "code": "DhhKqoAzHga",
+   "date": "2026-12-28",
+   "book": "축복하는 요메쿠비",
+   "video": true,
+   "kind": "구조",
+   "spoiler": false,
+   "hook": "『축복하는 요메쿠비』는 이렇게 생겼습니다."
+  },
+  {
+   "code": "DheiksfOMdc",
+   "date": "2026-12-27",
+   "book": "축복하는 요메쿠비",
+   "video": true,
+   "kind": "영상",
+   "spoiler": false,
+   "hook": "축하할 혼례를, 장례의 말로 설명합니다."
+  },
   {
    "code": "DhUMDitOXhe",
    "date": "2026-12-23",
@@ -19375,6 +19411,7 @@ window.SHELF = {
    "plus": false,
    "gajebon": false,
    "genre": "비소설",
+   "genre_fixed": "비소설",
    "deep": true,
    "slug": "에이전트-워크플로우",
    "excerpt": "AI 와 함께 일한다면 반드시 읽어야할 책입니다. 막연하게만 느껴졌던 AI 와 함께 일하는 것에 대한 생각을 정리할 수 있는 책입니다. 약 360페이지, 프롤로그와 에필로그 사이에 7개의 장이 있습니다. 1장 AI를 쓸수록 일이 늘어나는 사람 2장 STORY 3장 WHY 4장 NATIVE 5장 CYCLE 6장 SYNC 7장 THINK 2장부터 5장까지의 STORY, WHY, NATIVE, CYCLE 네 가지가 이 책의 틀인 SYNC CODE입니다. 이 책은 매뉴얼이 아니라 이야기로 쓰였습니다. 이런 이유로 책의 가독성이 생각보다 좋습니다.",
